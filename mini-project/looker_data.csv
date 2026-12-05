@@ -1,0 +1,1045 @@
+Student ID,Subject,Gender,Age,Weekly Study Time,Study Time Order,Past Failures,Absences,Term 1 Mark (G1),Term 2 Mark (G2),Final Mark (G3),Grade Band,Mother Education,Father Education,Internet at Home,Wants Higher Education,Actual Result,Predicted Result,Pass Probability,Risk Level,Data Split,Prediction Correct
+1,Math,Female,18,2-5 hours,2,0,6,5,6,6,F (0-9),Higher education,Higher education,No,Yes,FAIL,FAIL,0.055,High risk,Training,Yes
+2,Math,Female,17,2-5 hours,2,0,4,5,5,6,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.09,High risk,Test (unseen),Yes
+3,Math,Female,15,2-5 hours,2,3,10,7,8,10,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.715,Medium risk,Training,Yes
+4,Math,Female,15,5-10 hours,3,0,2,15,14,15,B (14-15),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,0.99,Low risk,Test (unseen),Yes
+5,Math,Female,16,2-5 hours,2,0,4,6,10,10,D (10-11),Secondary,Secondary,No,Yes,PASS,PASS,0.93,Low risk,Training,Yes
+6,Math,Male,16,2-5 hours,2,0,10,15,15,15,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+7,Math,Male,16,2-5 hours,2,0,0,12,12,11,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+8,Math,Female,17,2-5 hours,2,0,6,6,5,6,F (0-9),Higher education,Higher education,No,Yes,FAIL,FAIL,0.065,High risk,Training,Yes
+9,Math,Male,15,2-5 hours,2,0,0,16,18,19,A (16-20),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+10,Math,Male,15,2-5 hours,2,0,0,14,15,15,B (14-15),Secondary,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+11,Math,Female,15,2-5 hours,2,0,0,10,8,9,F (0-9),Higher education,Higher education,Yes,Yes,FAIL,FAIL,0.1,High risk,Training,Yes
+12,Math,Female,15,5-10 hours,3,0,4,10,12,12,C (12-13),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.97,Low risk,Training,Yes
+13,Math,Male,15,Under 2 hours,1,0,2,14,14,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+14,Math,Male,15,2-5 hours,2,0,2,10,10,11,D (10-11),Higher education,Secondary,Yes,Yes,PASS,PASS,0.935,Low risk,Training,Yes
+15,Math,Male,15,5-10 hours,3,0,0,14,16,16,A (16-20),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+16,Math,Female,16,Under 2 hours,1,0,4,14,14,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+17,Math,Female,16,5-10 hours,3,0,6,13,14,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+18,Math,Female,16,2-5 hours,2,0,4,8,10,10,D (10-11),Secondary,Secondary,No,Yes,PASS,PASS,0.96,Low risk,Training,Yes
+19,Math,Male,17,Under 2 hours,1,3,16,6,5,5,F (0-9),Secondary,5th-9th grade,Yes,Yes,FAIL,FAIL,0.035,High risk,Training,Yes
+20,Math,Male,16,Under 2 hours,1,0,4,8,10,10,D (10-11),Higher education,Secondary,Yes,Yes,PASS,PASS,0.9,Low risk,Training,Yes
+21,Math,Male,15,2-5 hours,2,0,0,13,14,15,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+22,Math,Male,15,Under 2 hours,1,0,0,12,15,15,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,0.99,Low risk,Test (unseen),Yes
+23,Math,Male,16,2-5 hours,2,0,2,15,15,16,A (16-20),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+24,Math,Male,16,2-5 hours,2,0,0,13,13,12,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+25,Math,Female,15,5-10 hours,3,0,2,10,9,8,F (0-9),5th-9th grade,Higher education,Yes,Yes,FAIL,FAIL,0.1,High risk,Training,Yes
+26,Math,Female,16,Under 2 hours,1,2,14,6,9,8,F (0-9),5th-9th grade,5th-9th grade,Yes,Yes,FAIL,FAIL,0.09,High risk,Training,Yes
+27,Math,Male,15,Under 2 hours,1,0,2,12,12,11,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+28,Math,Male,15,Under 2 hours,1,0,4,15,16,15,B (14-15),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+29,Math,Male,16,2-5 hours,2,0,4,11,11,11,D (10-11),Secondary,Higher education,Yes,Yes,PASS,PASS,0.965,Low risk,Test (unseen),Yes
+30,Math,Male,16,2-5 hours,2,0,16,10,12,11,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,0.93,Low risk,Training,Yes
+31,Math,Male,15,2-5 hours,2,0,0,9,11,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,0.96,Low risk,Training,Yes
+32,Math,Male,15,2-5 hours,2,0,0,17,16,17,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+33,Math,Male,15,2-5 hours,2,0,0,17,16,16,A (16-20),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+34,Math,Male,15,2-5 hours,2,0,0,8,10,12,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,0.86,Low risk,Test (unseen),Yes
+35,Math,Male,16,Under 2 hours,1,0,0,12,14,15,B (14-15),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+36,Math,Female,15,Under 2 hours,1,0,0,8,7,6,F (0-9),5th-9th grade,Secondary,No,Yes,FAIL,FAIL,0.08,High risk,Training,Yes
+37,Math,Male,15,5-10 hours,3,0,2,15,16,18,A (16-20),Higher education,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+38,Math,Male,16,5-10 hours,3,0,7,15,16,15,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+39,Math,Female,15,5-10 hours,3,0,2,12,12,11,D (10-11),Secondary,Higher education,Yes,Yes,PASS,PASS,0.965,Low risk,Training,Yes
+40,Math,Female,15,Under 2 hours,1,0,8,14,13,13,C (12-13),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,0.955,Low risk,Training,Yes
+41,Math,Female,16,2-5 hours,2,1,25,7,10,11,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.625,Medium risk,Test (unseen),Yes
+42,Math,Male,15,Under 2 hours,1,0,8,12,12,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+43,Math,Male,15,2-5 hours,2,0,2,19,18,18,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+44,Math,Male,15,Under 2 hours,1,0,0,8,8,11,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,FAIL,0.19,High risk,Test (unseen),No
+45,Math,Female,16,2-5 hours,2,1,14,10,10,9,F (0-9),5th-9th grade,5th-9th grade,Yes,Yes,FAIL,FAIL,0.315,High risk,Training,Yes
+46,Math,Female,15,2-5 hours,2,0,8,8,8,6,F (0-9),Higher education,Secondary,Yes,Yes,FAIL,FAIL,0.065,High risk,Training,Yes
+47,Math,Female,16,2-5 hours,2,0,12,11,12,11,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,0.985,Low risk,Test (unseen),Yes
+48,Math,Male,16,Over 10 hours,4,0,4,19,19,20,A (16-20),Higher education,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+49,Math,Male,15,2-5 hours,2,0,2,15,15,14,B (14-15),Higher education,5th-9th grade,No,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+50,Math,Female,15,2-5 hours,2,1,2,7,7,7,F (0-9),Higher education,Higher education,Yes,Yes,FAIL,FAIL,0.045,High risk,Training,Yes
+51,Math,Female,16,2-5 hours,2,0,2,12,13,13,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+52,Math,Female,15,2-5 hours,2,0,2,11,13,13,C (12-13),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+53,Math,Male,15,Under 2 hours,1,1,6,11,11,10,D (10-11),Higher education,5th-9th grade,No,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+54,Math,Female,15,Under 2 hours,1,0,0,8,10,11,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,0.915,Low risk,Training,Yes
+55,Math,Female,15,Under 2 hours,1,0,6,10,13,13,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+56,Math,Female,16,2-5 hours,2,0,8,8,9,10,D (10-11),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.75,Medium risk,Training,Yes
+57,Math,Female,15,2-5 hours,2,0,0,14,15,15,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+58,Math,Male,15,2-5 hours,2,0,4,14,15,15,B (14-15),Higher education,Higher education,No,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+59,Math,Male,15,2-5 hours,2,0,2,9,10,9,F (0-9),Primary (4th grade),5th-9th grade,Yes,Yes,FAIL,FAIL,0.29,High risk,Training,Yes
+60,Math,Female,16,2-5 hours,2,0,2,15,16,16,A (16-20),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+61,Math,Female,16,2-5 hours,2,0,6,10,11,11,D (10-11),Higher education,Higher education,No,Yes,PASS,PASS,0.925,Low risk,Test (unseen),Yes
+62,Math,Female,16,Under 2 hours,1,0,6,10,8,11,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.75,Medium risk,Training,Yes
+63,Math,Female,16,2-5 hours,2,0,4,8,10,9,F (0-9),Primary (4th grade),5th-9th grade,Yes,Yes,FAIL,FAIL,0.28,High risk,Training,Yes
+64,Math,Female,16,5-10 hours,3,0,2,10,9,9,F (0-9),Higher education,Secondary,Yes,Yes,FAIL,FAIL,0.1,High risk,Training,Yes
+65,Math,Female,15,2-5 hours,2,0,0,10,10,10,D (10-11),Higher education,Secondary,Yes,Yes,PASS,PASS,0.75,Medium risk,Test (unseen),Yes
+66,Math,Female,16,2-5 hours,2,0,2,16,15,15,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+67,Math,Male,15,Over 10 hours,4,0,4,13,13,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+68,Math,Female,16,Over 10 hours,4,0,4,7,7,6,F (0-9),Secondary,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.1,High risk,Test (unseen),Yes
+69,Math,Female,15,2-5 hours,2,0,2,8,9,8,F (0-9),5th-9th grade,5th-9th grade,Yes,Yes,FAIL,FAIL,0.155,High risk,Training,Yes
+70,Math,Female,15,Over 10 hours,4,0,12,16,16,16,A (16-20),Secondary,Primary (4th grade),Yes,Yes,PASS,PASS,0.975,Low risk,Test (unseen),Yes
+71,Math,Male,16,Over 10 hours,4,0,0,13,15,15,B (14-15),Secondary,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+72,Math,Male,15,Over 10 hours,4,0,0,10,10,10,D (10-11),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,0.895,Low risk,Training,Yes
+73,Math,Female,15,2-5 hours,2,2,2,8,6,5,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.075,High risk,Training,Yes
+74,Math,Male,16,Under 2 hours,1,0,2,12,12,14,B (14-15),Secondary,Primary (4th grade),No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+75,Math,Female,16,2-5 hours,2,0,54,11,12,11,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,0.935,Low risk,Training,Yes
+76,Math,Male,15,2-5 hours,2,0,6,9,9,10,D (10-11),Higher education,Secondary,Yes,Yes,PASS,PASS,0.765,Medium risk,Training,Yes
+77,Math,Male,15,Over 10 hours,4,0,8,11,11,10,D (10-11),Higher education,None,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+78,Math,Female,16,Over 10 hours,4,0,0,11,11,11,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+79,Math,Male,17,Under 2 hours,1,3,2,8,8,10,D (10-11),5th-9th grade,Primary (4th grade),Yes,No,PASS,PASS,0.74,Medium risk,Training,Yes
+80,Math,Female,16,2-5 hours,2,0,12,5,5,5,F (0-9),Secondary,Higher education,Yes,Yes,FAIL,FAIL,0.025,High risk,Training,Yes
+81,Math,Male,15,Under 2 hours,1,0,2,10,12,12,C (12-13),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,0.965,Low risk,Training,Yes
+82,Math,Male,15,5-10 hours,3,0,4,11,10,11,D (10-11),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,0.94,Low risk,Training,Yes
+83,Math,Female,15,2-5 hours,2,0,10,7,6,6,F (0-9),Secondary,5th-9th grade,Yes,Yes,FAIL,FAIL,0.02,High risk,Training,Yes
+84,Math,Male,15,2-5 hours,2,0,4,15,15,15,B (14-15),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+85,Math,Female,15,2-5 hours,2,0,2,9,10,10,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.87,Low risk,Training,Yes
+86,Math,Female,15,2-5 hours,2,2,6,7,9,8,F (0-9),Higher education,Higher education,Yes,Yes,FAIL,FAIL,0.12,High risk,Training,Yes
+87,Math,Female,16,2-5 hours,2,0,4,8,7,6,F (0-9),5th-9th grade,5th-9th grade,No,Yes,FAIL,FAIL,0.245,High risk,Test (unseen),Yes
+88,Math,Female,15,5-10 hours,3,0,4,13,14,14,B (14-15),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+89,Math,Male,16,2-5 hours,2,1,12,11,10,10,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.965,Low risk,Training,Yes
+90,Math,Male,16,2-5 hours,2,0,18,8,6,7,F (0-9),Higher education,Higher education,No,Yes,FAIL,FAIL,0.22,High risk,Test (unseen),Yes
+91,Math,Female,16,5-10 hours,3,0,0,7,7,8,F (0-9),Secondary,Secondary,Yes,Yes,FAIL,FAIL,0.015,High risk,Training,Yes
+92,Math,Female,15,Under 2 hours,1,0,4,16,17,18,A (16-20),Higher education,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+93,Math,Female,16,2-5 hours,2,0,4,7,6,6,F (0-9),Secondary,Primary (4th grade),No,Yes,FAIL,FAIL,0.075,High risk,Training,Yes
+94,Math,Female,16,2-5 hours,2,0,0,11,10,10,D (10-11),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,0.975,Low risk,Training,Yes
+95,Math,Male,15,Over 10 hours,4,0,6,11,13,14,B (14-15),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+96,Math,Female,15,Over 10 hours,4,1,2,7,10,10,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.865,Low risk,Training,Yes
+97,Math,Male,16,Under 2 hours,1,0,2,11,15,15,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+98,Math,Female,16,2-5 hours,2,0,2,8,9,10,D (10-11),5th-9th grade,Primary (4th grade),No,Yes,PASS,PASS,0.8,Low risk,Training,Yes
+99,Math,Female,16,Under 2 hours,1,0,6,11,14,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+100,Math,Female,16,5-10 hours,3,0,0,7,9,8,F (0-9),Higher education,Secondary,Yes,Yes,FAIL,FAIL,0.075,High risk,Training,Yes
+101,Math,Male,16,Under 2 hours,1,0,14,7,7,5,F (0-9),Higher education,Higher education,Yes,Yes,FAIL,FAIL,0.03,High risk,Training,Yes
+102,Math,Male,16,5-10 hours,3,0,0,16,17,17,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+103,Math,Male,15,Under 2 hours,1,0,4,10,13,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+104,Math,Female,15,2-5 hours,2,0,26,7,6,6,F (0-9),Secondary,5th-9th grade,Yes,Yes,FAIL,FAIL,0.025,High risk,Training,Yes
+105,Math,Male,15,2-5 hours,2,0,0,16,18,18,A (16-20),Secondary,Higher education,Yes,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+106,Math,Female,15,Over 10 hours,4,0,10,10,11,11,D (10-11),Secondary,Secondary,No,Yes,PASS,PASS,0.945,Low risk,Training,Yes
+107,Math,Female,15,Over 10 hours,4,0,8,7,8,8,F (0-9),5th-9th grade,5th-9th grade,Yes,Yes,FAIL,FAIL,0.05,High risk,Training,Yes
+108,Math,Male,16,5-10 hours,3,0,2,16,18,18,A (16-20),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+109,Math,Male,15,Over 10 hours,4,0,6,10,13,13,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,0.97,Low risk,Training,Yes
+110,Math,Female,16,5-10 hours,3,0,4,14,15,16,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+111,Math,Male,15,Under 2 hours,1,0,6,18,19,19,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+112,Math,Female,16,5-10 hours,3,1,0,7,10,10,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,0.855,Low risk,Training,Yes
+113,Math,Female,16,2-5 hours,2,1,6,10,13,13,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.89,Low risk,Training,Yes
+114,Math,Male,15,Under 2 hours,1,0,10,18,19,19,A (16-20),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+115,Math,Male,15,2-5 hours,2,0,8,9,9,9,F (0-9),5th-9th grade,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.24,High risk,Training,Yes
+116,Math,Male,16,2-5 hours,2,0,2,15,15,16,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+117,Math,Male,15,2-5 hours,2,0,2,11,13,14,B (14-15),Higher education,Higher education,No,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+118,Math,Male,16,Under 2 hours,1,0,0,13,14,13,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+119,Math,Male,17,2-5 hours,2,1,20,9,7,8,F (0-9),Primary (4th grade),Secondary,Yes,Yes,FAIL,FAIL,0.075,High risk,Training,Yes
+120,Math,Male,15,Under 2 hours,1,0,6,14,13,13,C (12-13),Secondary,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+121,Math,Female,15,2-5 hours,2,0,2,16,15,15,B (14-15),Primary (4th grade),5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+122,Math,Male,15,Over 10 hours,4,0,6,16,14,15,B (14-15),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+123,Math,Female,16,2-5 hours,2,0,2,13,13,13,C (12-13),5th-9th grade,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+124,Math,Male,16,Under 2 hours,1,0,18,14,11,13,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+125,Math,Female,16,2-5 hours,2,0,0,8,7,8,F (0-9),5th-9th grade,5th-9th grade,Yes,Yes,FAIL,FAIL,0.065,High risk,Training,Yes
+126,Math,Male,15,Under 2 hours,1,0,0,13,13,12,C (12-13),Secondary,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+127,Math,Female,15,2-5 hours,2,0,0,7,10,11,D (10-11),Secondary,Higher education,Yes,Yes,PASS,PASS,0.94,Low risk,Training,Yes
+128,Math,Female,19,2-5 hours,2,3,2,7,8,9,F (0-9),None,Primary (4th grade),No,No,FAIL,FAIL,0.095,High risk,Training,Yes
+129,Math,Male,18,Under 2 hours,1,2,0,7,4,0,F (0-9),5th-9th grade,5th-9th grade,Yes,Yes,FAIL,FAIL,0.0,High risk,Training,Yes
+130,Math,Male,16,Under 2 hours,1,0,8,18,18,18,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+131,Math,Female,15,5-10 hours,3,2,0,12,0,0,F (0-9),Secondary,Higher education,Yes,Yes,FAIL,FAIL,0.09,High risk,Training,Yes
+132,Math,Female,15,Under 2 hours,1,0,0,8,0,0,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.045,High risk,Training,Yes
+133,Math,Female,17,Under 2 hours,1,0,12,10,13,12,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.965,Low risk,Training,Yes
+134,Math,Female,16,Under 2 hours,1,0,16,12,11,11,D (10-11),Secondary,Higher education,Yes,Yes,PASS,PASS,0.98,Low risk,Test (unseen),Yes
+135,Math,Male,15,2-5 hours,2,0,0,9,0,0,F (0-9),Secondary,Higher education,No,Yes,FAIL,FAIL,0.095,High risk,Training,Yes
+136,Math,Female,15,5-10 hours,3,0,0,11,0,0,F (0-9),Higher education,Higher education,Yes,Yes,FAIL,FAIL,0.11,High risk,Training,Yes
+137,Math,Male,17,2-5 hours,2,0,0,10,0,0,F (0-9),Secondary,Higher education,No,Yes,FAIL,FAIL,0.265,High risk,Test (unseen),Yes
+138,Math,Female,16,Under 2 hours,1,2,0,4,0,0,F (0-9),Secondary,Secondary,Yes,Yes,FAIL,FAIL,0.005,High risk,Training,Yes
+139,Math,Male,16,2-5 hours,2,1,0,14,12,12,C (12-13),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+140,Math,Female,15,Under 2 hours,1,0,0,16,16,15,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+141,Math,Male,15,Over 10 hours,4,0,0,7,9,0,F (0-9),Higher education,Secondary,Yes,Yes,FAIL,FAIL,0.085,High risk,Training,Yes
+142,Math,Male,16,Under 2 hours,1,2,8,9,9,9,F (0-9),5th-9th grade,5th-9th grade,Yes,Yes,FAIL,FAIL,0.175,High risk,Training,Yes
+143,Math,Female,15,5-10 hours,3,0,2,9,11,11,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,0.96,Low risk,Training,Yes
+144,Math,Female,16,Under 2 hours,1,0,2,14,14,13,C (12-13),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+145,Math,Male,17,Under 2 hours,1,3,0,5,0,0,F (0-9),5th-9th grade,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.03,High risk,Training,Yes
+146,Math,Female,15,2-5 hours,2,0,0,8,11,11,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.77,Medium risk,Test (unseen),Yes
+147,Math,Female,15,2-5 hours,2,3,0,6,7,0,F (0-9),Secondary,5th-9th grade,Yes,Yes,FAIL,FAIL,0.035,High risk,Training,Yes
+148,Math,Female,15,2-5 hours,2,0,2,10,11,11,D (10-11),Primary (4th grade),5th-9th grade,Yes,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+149,Math,Male,16,Under 2 hours,1,0,0,7,6,0,F (0-9),Higher education,Higher education,Yes,No,FAIL,FAIL,0.06,High risk,Training,Yes
+150,Math,Male,15,Under 2 hours,1,3,0,8,9,10,D (10-11),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.665,Medium risk,Training,Yes
+151,Math,Male,18,Under 2 hours,1,3,0,6,5,0,F (0-9),Primary (4th grade),Primary (4th grade),Yes,No,FAIL,FAIL,0.025,High risk,Training,Yes
+152,Math,Male,16,Under 2 hours,1,1,6,12,13,14,B (14-15),5th-9th grade,Primary (4th grade),No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+153,Math,Female,15,5-10 hours,3,2,8,10,10,10,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,0.895,Low risk,Training,Yes
+154,Math,Male,19,Under 2 hours,1,3,0,5,0,0,F (0-9),Secondary,5th-9th grade,Yes,No,FAIL,FAIL,0.03,High risk,Training,Yes
+155,Math,Female,17,Under 2 hours,1,0,0,11,11,12,C (12-13),Higher education,Higher education,No,Yes,PASS,PASS,0.975,Low risk,Training,Yes
+156,Math,Male,15,2-5 hours,2,0,2,11,8,8,F (0-9),5th-9th grade,Secondary,No,Yes,FAIL,FAIL,0.16,High risk,Training,Yes
+157,Math,Male,17,Under 2 hours,1,0,8,16,12,13,C (12-13),Primary (4th grade),5th-9th grade,No,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+158,Math,Female,18,Under 2 hours,1,3,6,9,8,10,D (10-11),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,0.785,Medium risk,Training,Yes
+159,Math,Male,16,Under 2 hours,1,0,2,17,15,15,B (14-15),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,0.985,Low risk,Test (unseen),Yes
+160,Math,Male,16,2-5 hours,2,1,4,10,12,12,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,0.96,Low risk,Training,Yes
+161,Math,Male,17,Under 2 hours,1,2,0,7,6,0,F (0-9),5th-9th grade,Primary (4th grade),Yes,No,FAIL,FAIL,0.02,High risk,Training,Yes
+162,Math,Male,15,2-5 hours,2,2,6,5,9,7,F (0-9),Secondary,5th-9th grade,Yes,Yes,FAIL,FAIL,0.195,High risk,Test (unseen),Yes
+163,Math,Male,16,Under 2 hours,1,1,0,7,0,0,F (0-9),Primary (4th grade),5th-9th grade,No,Yes,FAIL,FAIL,0.035,High risk,Training,Yes
+164,Math,Male,17,Under 2 hours,1,0,2,10,10,10,D (10-11),Primary (4th grade),Secondary,Yes,No,PASS,PASS,0.87,Low risk,Training,Yes
+165,Math,Male,17,2-5 hours,2,3,0,5,8,7,F (0-9),Primary (4th grade),Primary (4th grade),No,No,FAIL,FAIL,0.135,High risk,Test (unseen),Yes
+166,Math,Male,16,Under 2 hours,1,1,16,12,11,12,C (12-13),Secondary,5th-9th grade,No,No,PASS,PASS,0.99,Low risk,Training,Yes
+167,Math,Male,16,2-5 hours,2,0,4,10,10,10,D (10-11),5th-9th grade,5th-9th grade,Yes,No,PASS,PASS,0.835,Low risk,Test (unseen),Yes
+168,Math,Female,16,2-5 hours,2,0,0,14,15,16,A (16-20),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+169,Math,Female,16,2-5 hours,2,0,0,6,7,0,F (0-9),5th-9th grade,5th-9th grade,Yes,Yes,FAIL,FAIL,0.01,High risk,Training,Yes
+170,Math,Female,16,2-5 hours,2,0,0,14,14,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+171,Math,Male,16,Under 2 hours,1,2,0,6,5,0,F (0-9),Secondary,Higher education,Yes,Yes,FAIL,FAIL,0.075,High risk,Test (unseen),Yes
+172,Math,Male,16,2-5 hours,2,0,2,13,15,16,A (16-20),Primary (4th grade),None,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+173,Math,Male,17,2-5 hours,2,0,0,13,11,10,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,0.985,Low risk,Test (unseen),Yes
+174,Math,Female,16,2-5 hours,2,3,0,8,7,0,F (0-9),Primary (4th grade),Secondary,Yes,Yes,FAIL,FAIL,0.095,High risk,Training,Yes
+175,Math,Female,16,2-5 hours,2,0,4,10,11,9,F (0-9),Secondary,Secondary,Yes,Yes,FAIL,PASS,0.94,Low risk,Test (unseen),No
+176,Math,Male,17,2-5 hours,2,0,4,10,9,9,F (0-9),Higher education,Secondary,Yes,Yes,FAIL,FAIL,0.245,High risk,Training,Yes
+177,Math,Female,16,2-5 hours,2,0,2,13,13,11,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+178,Math,Male,17,2-5 hours,2,0,4,6,5,6,F (0-9),Secondary,Secondary,Yes,Yes,FAIL,FAIL,0.035,High risk,Training,Yes
+179,Math,Male,16,Under 2 hours,1,0,10,10,8,9,F (0-9),Higher education,5th-9th grade,Yes,Yes,FAIL,FAIL,0.41,High risk,Test (unseen),Yes
+180,Math,Male,17,2-5 hours,2,0,4,10,10,11,D (10-11),Higher education,Secondary,Yes,Yes,PASS,PASS,0.955,Low risk,Training,Yes
+181,Math,Male,16,2-5 hours,2,0,10,9,8,8,F (0-9),Higher education,Secondary,Yes,Yes,FAIL,FAIL,0.265,High risk,Test (unseen),Yes
+182,Math,Male,16,2-5 hours,2,0,2,12,13,12,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+183,Math,Female,17,2-5 hours,2,0,0,16,17,17,A (16-20),5th-9th grade,Higher education,No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+184,Math,Female,17,2-5 hours,2,0,56,9,9,8,F (0-9),Secondary,Secondary,Yes,Yes,FAIL,FAIL,0.095,High risk,Training,Yes
+185,Math,Female,16,2-5 hours,2,0,14,12,13,12,C (12-13),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,0.98,Low risk,Test (unseen),Yes
+186,Math,Male,17,2-5 hours,2,0,12,12,12,11,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+187,Math,Male,16,Under 2 hours,1,0,2,11,12,11,D (10-11),Primary (4th grade),5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+188,Math,Male,16,2-5 hours,2,0,0,15,15,15,B (14-15),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+189,Math,Female,17,2-5 hours,2,0,6,8,7,9,F (0-9),Secondary,Secondary,Yes,Yes,FAIL,FAIL,0.055,High risk,Training,Yes
+190,Math,Male,17,2-5 hours,2,0,4,8,9,10,D (10-11),Primary (4th grade),5th-9th grade,No,Yes,PASS,PASS,0.73,Medium risk,Training,Yes
+191,Math,Female,16,2-5 hours,2,0,10,11,12,13,C (12-13),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+192,Math,Female,17,2-5 hours,2,0,0,8,8,9,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.11,High risk,Training,Yes
+193,Math,Male,17,2-5 hours,2,0,12,7,8,8,F (0-9),Primary (4th grade),5th-9th grade,Yes,Yes,FAIL,FAIL,0.035,High risk,Training,Yes
+194,Math,Male,16,Under 2 hours,1,0,8,8,9,10,D (10-11),Secondary,Secondary,Yes,Yes,PASS,FAIL,0.4,High risk,Test (unseen),No
+195,Math,Male,16,Under 2 hours,1,0,0,13,14,14,B (14-15),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+196,Math,Female,17,2-5 hours,2,0,0,14,15,15,B (14-15),5th-9th grade,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+197,Math,Male,17,Under 2 hours,1,0,4,17,15,16,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+198,Math,Male,16,Under 2 hours,1,0,8,9,9,10,D (10-11),Secondary,Secondary,Yes,Yes,PASS,FAIL,0.465,High risk,Test (unseen),No
+199,Math,Female,17,Under 2 hours,1,1,24,18,18,18,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,0.965,Low risk,Training,Yes
+200,Math,Female,16,2-5 hours,2,0,0,9,9,10,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,0.785,Medium risk,Training,Yes
+201,Math,Female,16,2-5 hours,2,0,2,16,16,16,A (16-20),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+202,Math,Female,16,2-5 hours,2,0,6,8,10,10,D (10-11),5th-9th grade,Secondary,No,Yes,PASS,PASS,0.95,Low risk,Training,Yes
+203,Math,Female,17,2-5 hours,2,0,4,9,9,10,D (10-11),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,0.805,Low risk,Training,Yes
+204,Math,Female,17,Under 2 hours,1,0,18,7,6,6,F (0-9),5th-9th grade,5th-9th grade,Yes,Yes,FAIL,FAIL,0.065,High risk,Test (unseen),Yes
+205,Math,Female,16,Over 10 hours,4,0,6,10,10,11,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.93,Low risk,Training,Yes
+206,Math,Female,17,5-10 hours,3,1,28,10,9,9,F (0-9),Secondary,Higher education,Yes,Yes,FAIL,FAIL,0.075,High risk,Training,Yes
+207,Math,Female,16,2-5 hours,2,3,5,7,7,7,F (0-9),Secondary,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.045,High risk,Training,Yes
+208,Math,Female,16,2-5 hours,2,0,10,11,12,13,C (12-13),Higher education,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+209,Math,Female,16,Under 2 hours,1,0,6,9,9,10,D (10-11),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,0.575,Medium risk,Test (unseen),Yes
+210,Math,Female,17,5-10 hours,3,0,6,7,7,7,F (0-9),Higher education,Secondary,Yes,Yes,FAIL,FAIL,0.025,High risk,Training,Yes
+211,Math,Female,19,Over 10 hours,4,0,10,8,8,8,F (0-9),Secondary,Secondary,Yes,Yes,FAIL,FAIL,0.065,High risk,Training,Yes
+212,Math,Male,17,2-5 hours,2,0,13,12,12,13,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+213,Math,Female,16,2-5 hours,2,0,0,12,13,14,B (14-15),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+214,Math,Male,18,2-5 hours,2,1,15,6,7,8,F (0-9),5th-9th grade,5th-9th grade,Yes,Yes,FAIL,FAIL,0.01,High risk,Training,Yes
+215,Math,Female,17,Under 2 hours,1,0,12,8,10,10,D (10-11),Higher education,Higher education,No,Yes,PASS,PASS,0.885,Low risk,Training,Yes
+216,Math,Female,17,2-5 hours,2,0,2,14,15,15,B (14-15),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+217,Math,Female,17,2-5 hours,2,2,22,6,6,4,F (0-9),Higher education,Secondary,Yes,Yes,FAIL,FAIL,0.015,High risk,Training,Yes
+218,Math,Male,18,2-5 hours,2,1,13,6,6,8,F (0-9),Secondary,Secondary,Yes,Yes,FAIL,FAIL,0.01,High risk,Training,Yes
+219,Math,Female,17,Under 2 hours,1,0,3,7,7,8,F (0-9),5th-9th grade,Secondary,No,Yes,FAIL,FAIL,0.125,High risk,Test (unseen),Yes
+220,Math,Female,17,5-10 hours,3,0,4,9,10,10,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.705,Medium risk,Test (unseen),Yes
+221,Math,Female,17,2-5 hours,2,0,2,6,6,6,F (0-9),5th-9th grade,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.025,High risk,Training,Yes
+222,Math,Female,17,5-10 hours,3,1,0,6,5,0,F (0-9),Primary (4th grade),Primary (4th grade),No,Yes,FAIL,FAIL,0.015,High risk,Training,Yes
+223,Math,Female,16,2-5 hours,2,0,2,16,16,17,A (16-20),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,0.975,Low risk,Training,Yes
+224,Math,Male,18,2-5 hours,2,0,0,12,13,13,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.99,Low risk,Test (unseen),Yes
+225,Math,Female,16,5-10 hours,3,0,0,13,13,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+226,Math,Female,18,2-5 hours,2,1,16,9,8,7,F (0-9),Secondary,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.265,High risk,Test (unseen),Yes
+227,Math,Female,17,2-5 hours,2,0,10,16,15,15,B (14-15),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,0.99,Low risk,Test (unseen),Yes
+228,Math,Male,17,2-5 hours,2,0,2,12,11,12,C (12-13),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+229,Math,Male,18,2-5 hours,2,0,14,10,8,9,F (0-9),5th-9th grade,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.175,High risk,Training,Yes
+230,Math,Female,17,5-10 hours,3,0,10,12,10,12,C (12-13),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+231,Math,Female,17,2-5 hours,2,0,14,13,13,14,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,0.99,Low risk,Test (unseen),Yes
+232,Math,Male,17,2-5 hours,2,0,4,11,11,11,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+233,Math,Male,17,2-5 hours,2,0,14,11,9,9,F (0-9),Higher education,Higher education,Yes,Yes,FAIL,FAIL,0.195,High risk,Training,Yes
+234,Math,Male,16,2-5 hours,2,0,2,14,13,13,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+235,Math,Male,16,2-5 hours,2,0,18,9,7,6,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.075,High risk,Training,Yes
+236,Math,Male,16,5-10 hours,3,0,10,11,9,10,D (10-11),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,0.625,Medium risk,Test (unseen),Yes
+237,Math,Male,17,2-5 hours,2,0,4,14,13,13,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+238,Math,Female,16,Under 2 hours,1,0,20,13,12,12,C (12-13),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.965,Low risk,Test (unseen),Yes
+239,Math,Female,17,2-5 hours,2,0,2,13,11,11,D (10-11),5th-9th grade,Primary (4th grade),No,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+240,Math,Male,18,2-5 hours,2,1,0,7,7,0,F (0-9),5th-9th grade,5th-9th grade,Yes,No,FAIL,FAIL,0.055,High risk,Training,Yes
+241,Math,Male,17,2-5 hours,2,0,14,12,12,12,C (12-13),Higher education,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+242,Math,Male,17,2-5 hours,2,0,2,10,11,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,0.95,Low risk,Test (unseen),Yes
+243,Math,Male,16,Under 2 hours,1,0,0,6,0,0,F (0-9),Higher education,Secondary,Yes,Yes,FAIL,FAIL,0.025,High risk,Training,Yes
+244,Math,Male,16,Under 2 hours,1,0,0,13,12,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+245,Math,Female,18,5-10 hours,3,0,0,7,0,0,F (0-9),5th-9th grade,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.01,High risk,Training,Yes
+246,Math,Male,16,Under 2 hours,1,0,6,18,18,18,A (16-20),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+247,Math,Male,17,Under 2 hours,1,0,4,12,12,13,C (12-13),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+248,Math,Male,22,Under 2 hours,1,3,16,6,8,8,F (0-9),Secondary,Primary (4th grade),Yes,No,FAIL,FAIL,0.025,High risk,Training,Yes
+249,Math,Male,18,2-5 hours,2,1,8,3,5,5,F (0-9),Secondary,Secondary,Yes,Yes,FAIL,FAIL,0.01,High risk,Training,Yes
+250,Math,Male,16,Under 2 hours,1,0,0,13,15,15,B (14-15),None,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+251,Math,Male,18,Under 2 hours,1,1,0,6,8,8,F (0-9),Secondary,5th-9th grade,Yes,No,FAIL,FAIL,0.015,High risk,Training,Yes
+252,Math,Male,16,2-5 hours,2,0,6,7,10,10,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,0.895,Low risk,Training,Yes
+253,Math,Male,18,Under 2 hours,1,1,4,6,9,8,F (0-9),5th-9th grade,Primary (4th grade),Yes,No,FAIL,FAIL,0.03,High risk,Training,Yes
+254,Math,Male,16,Under 2 hours,1,0,0,8,9,8,F (0-9),5th-9th grade,Primary (4th grade),No,Yes,FAIL,FAIL,0.22,High risk,Training,Yes
+255,Math,Male,17,Under 2 hours,1,0,0,8,12,12,C (12-13),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.9,Low risk,Training,Yes
+256,Math,Male,17,Under 2 hours,1,1,2,7,9,8,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.085,High risk,Training,Yes
+257,Math,Female,17,Over 10 hours,4,0,6,14,12,13,C (12-13),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+258,Math,Male,19,2-5 hours,2,0,12,11,11,11,D (10-11),Higher education,Secondary,Yes,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+259,Math,Male,18,2-5 hours,2,0,8,15,14,14,B (14-15),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+260,Math,Female,17,Over 10 hours,4,0,0,10,9,0,F (0-9),5th-9th grade,5th-9th grade,Yes,Yes,FAIL,FAIL,0.41,High risk,Test (unseen),Yes
+261,Math,Female,18,2-5 hours,2,0,21,17,18,18,A (16-20),Higher education,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+262,Math,Male,18,2-5 hours,2,0,2,8,8,8,F (0-9),Higher education,Secondary,Yes,Yes,FAIL,FAIL,0.185,High risk,Test (unseen),Yes
+263,Math,Male,18,5-10 hours,3,0,1,13,12,12,C (12-13),Secondary,5th-9th grade,No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+264,Math,Female,17,5-10 hours,3,0,4,10,9,9,F (0-9),Secondary,Secondary,No,Yes,FAIL,FAIL,0.225,High risk,Training,Yes
+265,Math,Female,18,5-10 hours,3,0,0,9,10,0,F (0-9),5th-9th grade,5th-9th grade,Yes,Yes,FAIL,FAIL,0.265,High risk,Training,Yes
+266,Math,Male,18,2-5 hours,2,0,13,17,17,17,A (16-20),Secondary,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+267,Math,Male,17,2-5 hours,2,0,2,9,9,10,D (10-11),Secondary,Primary (4th grade),Yes,Yes,PASS,FAIL,0.375,High risk,Test (unseen),No
+268,Math,Female,18,2-5 hours,2,0,8,12,10,11,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+269,Math,Male,18,2-5 hours,2,0,10,10,9,10,D (10-11),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,0.785,Medium risk,Training,Yes
+270,Math,Female,18,2-5 hours,2,0,0,6,0,0,F (0-9),5th-9th grade,Primary (4th grade),Yes,No,FAIL,FAIL,0.04,High risk,Training,Yes
+271,Math,Female,19,2-5 hours,2,2,15,9,9,9,F (0-9),Secondary,Secondary,Yes,Yes,FAIL,FAIL,0.335,High risk,Test (unseen),Yes
+272,Math,Female,18,Over 10 hours,4,0,4,15,14,14,B (14-15),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+273,Math,Female,18,2-5 hours,2,0,2,11,11,11,D (10-11),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+274,Math,Male,17,2-5 hours,2,0,2,15,14,14,B (14-15),Primary (4th grade),5th-9th grade,No,Yes,PASS,PASS,0.985,Low risk,Test (unseen),Yes
+275,Math,Female,17,2-5 hours,2,0,2,10,10,10,D (10-11),5th-9th grade,Higher education,Yes,Yes,PASS,PASS,0.95,Low risk,Training,Yes
+276,Math,Female,17,2-5 hours,2,0,6,12,12,12,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+277,Math,Female,18,2-5 hours,2,0,75,10,9,9,F (0-9),Secondary,5th-9th grade,Yes,No,FAIL,FAIL,0.195,High risk,Training,Yes
+278,Math,Male,18,Under 2 hours,1,0,22,9,9,9,F (0-9),Higher education,Higher education,Yes,Yes,FAIL,FAIL,0.175,High risk,Training,Yes
+279,Math,Female,18,2-5 hours,2,1,15,9,8,8,F (0-9),Higher education,Higher education,Yes,Yes,FAIL,FAIL,0.095,High risk,Training,Yes
+280,Math,Male,18,Under 2 hours,1,0,8,10,11,10,D (10-11),Higher education,Secondary,Yes,Yes,PASS,PASS,0.97,Low risk,Training,Yes
+281,Math,Male,17,Under 2 hours,1,0,30,8,8,8,F (0-9),Higher education,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.08,High risk,Training,Yes
+282,Math,Male,17,Under 2 hours,1,1,19,11,9,10,D (10-11),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,0.79,Medium risk,Training,Yes
+283,Math,Female,18,Over 10 hours,4,0,1,12,12,12,C (12-13),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+284,Math,Female,18,2-5 hours,2,0,4,8,9,10,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.745,Medium risk,Training,Yes
+285,Math,Female,17,2-5 hours,2,0,4,10,9,11,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.82,Low risk,Training,Yes
+286,Math,Male,17,2-5 hours,2,0,2,12,10,11,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+287,Math,Female,18,5-10 hours,3,0,5,18,18,19,A (16-20),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+288,Math,Female,17,5-10 hours,3,0,6,13,12,12,C (12-13),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+289,Math,Male,18,5-10 hours,3,0,6,15,14,14,B (14-15),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+290,Math,Male,18,2-5 hours,2,0,9,15,13,15,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+291,Math,Male,18,2-5 hours,2,0,11,12,11,11,D (10-11),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+292,Math,Female,17,5-10 hours,3,0,0,15,15,15,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+293,Math,Female,18,2-5 hours,2,1,12,12,12,13,C (12-13),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+294,Math,Female,17,Over 10 hours,4,0,6,18,18,18,A (16-20),Secondary,Primary (4th grade),No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+295,Math,Male,18,5-10 hours,3,0,8,14,13,14,B (14-15),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+296,Math,Male,17,Under 2 hours,1,0,4,14,12,11,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+297,Math,Female,19,2-5 hours,2,0,0,10,9,0,F (0-9),Higher education,Higher education,Yes,Yes,FAIL,FAIL,0.17,High risk,Training,Yes
+298,Math,Female,18,2-5 hours,2,0,10,10,8,8,F (0-9),Higher education,Secondary,Yes,Yes,FAIL,FAIL,0.15,High risk,Training,Yes
+299,Math,Female,18,Over 10 hours,4,0,0,14,13,14,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+300,Math,Male,18,Under 2 hours,1,0,5,16,15,16,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+301,Math,Female,18,2-5 hours,2,0,14,12,10,11,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+302,Math,Male,17,Under 2 hours,1,0,0,11,11,10,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+303,Math,Female,17,5-10 hours,3,0,0,15,12,14,B (14-15),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+304,Math,Female,17,Over 10 hours,4,0,0,17,17,18,A (16-20),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+305,Math,Male,19,2-5 hours,2,1,20,15,14,13,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+306,Math,Female,18,2-5 hours,2,1,8,14,12,12,C (12-13),5th-9th grade,Higher education,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+307,Math,Male,20,Under 2 hours,1,0,0,17,18,18,A (16-20),Secondary,5th-9th grade,No,Yes,PASS,PASS,0.96,Low risk,Test (unseen),Yes
+308,Math,Male,19,Under 2 hours,1,1,38,8,9,8,F (0-9),Higher education,Higher education,Yes,Yes,FAIL,FAIL,0.245,High risk,Test (unseen),Yes
+309,Math,Male,19,2-5 hours,2,1,0,15,12,12,C (12-13),Secondary,Secondary,No,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+310,Math,Female,19,2-5 hours,2,1,18,12,10,10,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.93,Low risk,Training,Yes
+311,Math,Female,19,2-5 hours,2,1,0,9,9,0,F (0-9),Primary (4th grade),5th-9th grade,No,Yes,FAIL,FAIL,0.165,High risk,Training,Yes
+312,Math,Female,19,2-5 hours,2,0,20,14,12,13,C (12-13),5th-9th grade,Primary (4th grade),Yes,No,PASS,PASS,0.945,Low risk,Training,Yes
+313,Math,Male,19,2-5 hours,2,1,3,13,11,11,D (10-11),Primary (4th grade),5th-9th grade,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+314,Math,Female,19,2-5 hours,2,1,22,13,10,11,D (10-11),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,0.945,Low risk,Training,Yes
+315,Math,Female,19,5-10 hours,3,2,14,15,13,13,C (12-13),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.965,Low risk,Training,Yes
+316,Math,Female,19,5-10 hours,3,1,40,13,11,11,D (10-11),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,0.965,Low risk,Training,Yes
+317,Math,Female,18,2-5 hours,2,0,0,8,8,0,F (0-9),5th-9th grade,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.05,High risk,Training,Yes
+318,Math,Female,18,5-10 hours,3,0,9,9,10,9,F (0-9),Higher education,Secondary,Yes,Yes,FAIL,PASS,0.64,Medium risk,Test (unseen),No
+319,Math,Female,17,5-10 hours,3,0,0,11,11,10,D (10-11),Secondary,Higher education,Yes,Yes,PASS,PASS,0.97,Low risk,Training,Yes
+320,Math,Female,18,2-5 hours,2,0,2,11,11,11,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+321,Math,Female,17,2-5 hours,2,0,23,13,13,13,C (12-13),Higher education,Secondary,Yes,Yes,PASS,PASS,0.97,Low risk,Training,Yes
+322,Math,Female,17,2-5 hours,2,0,12,11,9,9,F (0-9),5th-9th grade,5th-9th grade,No,Yes,FAIL,PASS,0.575,Medium risk,Test (unseen),No
+323,Math,Female,17,5-10 hours,3,0,3,11,11,11,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+324,Math,Female,17,5-10 hours,3,0,1,12,14,15,B (14-15),Secondary,Primary (4th grade),Yes,Yes,PASS,PASS,0.99,Low risk,Test (unseen),Yes
+325,Math,Female,17,5-10 hours,3,0,0,16,15,15,B (14-15),None,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+326,Math,Male,18,5-10 hours,3,0,3,9,12,11,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,0.935,Low risk,Training,Yes
+327,Math,Male,17,Under 2 hours,1,0,3,14,15,16,A (16-20),Secondary,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+328,Math,Male,17,Under 2 hours,1,0,8,11,10,10,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+329,Math,Female,17,5-10 hours,3,0,7,10,9,9,F (0-9),Higher education,Higher education,Yes,Yes,FAIL,FAIL,0.14,High risk,Training,Yes
+330,Math,Female,17,5-10 hours,3,0,4,14,14,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+331,Math,Male,18,Over 10 hours,4,0,2,9,8,8,F (0-9),5th-9th grade,5th-9th grade,Yes,Yes,FAIL,FAIL,0.095,High risk,Training,Yes
+332,Math,Female,17,5-10 hours,3,0,7,12,14,14,B (14-15),5th-9th grade,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+333,Math,Female,18,2-5 hours,2,0,0,7,0,0,F (0-9),Secondary,Secondary,Yes,Yes,FAIL,FAIL,0.015,High risk,Test (unseen),Yes
+334,Math,Female,18,2-5 hours,2,0,0,8,8,0,F (0-9),5th-9th grade,5th-9th grade,Yes,Yes,FAIL,FAIL,0.135,High risk,Test (unseen),Yes
+335,Math,Female,18,Over 10 hours,4,0,0,10,9,0,F (0-9),5th-9th grade,5th-9th grade,No,Yes,FAIL,FAIL,0.17,High risk,Training,Yes
+336,Math,Female,17,5-10 hours,3,0,16,16,15,15,B (14-15),Secondary,Higher education,Yes,Yes,PASS,PASS,0.955,Low risk,Test (unseen),Yes
+337,Math,Female,19,5-10 hours,3,1,12,14,13,13,C (12-13),Secondary,Primary (4th grade),No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+338,Math,Female,17,2-5 hours,2,0,0,7,8,0,F (0-9),Secondary,5th-9th grade,Yes,Yes,FAIL,FAIL,0.025,High risk,Training,Yes
+339,Math,Female,18,Over 10 hours,4,0,7,16,15,17,A (16-20),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+340,Math,Female,17,2-5 hours,2,0,4,9,10,10,D (10-11),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,0.78,Medium risk,Test (unseen),Yes
+341,Math,Female,19,5-10 hours,3,1,4,11,12,11,D (10-11),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.975,Low risk,Training,Yes
+342,Math,Male,18,2-5 hours,2,1,0,10,10,0,F (0-9),Higher education,Higher education,Yes,Yes,FAIL,FAIL,0.265,High risk,Training,Yes
+343,Math,Male,18,2-5 hours,2,0,11,16,15,15,B (14-15),Secondary,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+344,Math,Female,17,2-5 hours,2,1,0,9,8,0,F (0-9),5th-9th grade,5th-9th grade,Yes,Yes,FAIL,FAIL,0.105,High risk,Training,Yes
+345,Math,Female,18,5-10 hours,3,0,4,11,10,10,D (10-11),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,0.91,Low risk,Test (unseen),Yes
+346,Math,Female,18,5-10 hours,3,0,7,13,13,14,B (14-15),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+347,Math,Male,18,5-10 hours,3,0,9,16,15,16,A (16-20),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+348,Math,Male,18,5-10 hours,3,0,0,10,10,9,F (0-9),Higher education,Secondary,Yes,Yes,FAIL,FAIL,0.31,High risk,Training,Yes
+349,Math,Female,17,5-10 hours,3,0,0,13,15,15,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+350,Math,Male,18,Under 2 hours,1,1,10,11,13,13,C (12-13),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+351,Math,Male,19,2-5 hours,2,3,8,8,7,8,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.105,High risk,Training,Yes
+352,Math,Male,17,2-5 hours,2,0,2,13,13,13,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+353,Math,Male,18,Under 2 hours,1,1,7,8,7,8,F (0-9),Primary (4th grade),Secondary,Yes,No,FAIL,FAIL,0.05,High risk,Training,Yes
+354,Math,Male,19,Under 2 hours,1,1,4,8,8,8,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.04,High risk,Training,Yes
+355,Math,Male,17,2-5 hours,2,0,4,13,11,11,D (10-11),Higher education,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+356,Math,Female,18,2-5 hours,2,0,0,10,9,9,F (0-9),Secondary,Secondary,No,Yes,FAIL,FAIL,0.4,High risk,Test (unseen),Yes
+357,Math,Female,17,2-5 hours,2,0,4,12,13,13,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+358,Math,Female,17,2-5 hours,2,0,2,12,12,11,D (10-11),Secondary,5th-9th grade,No,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+359,Math,Male,18,Under 2 hours,1,0,4,10,10,10,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.93,Low risk,Training,Yes
+360,Math,Female,18,5-10 hours,3,0,0,18,16,16,A (16-20),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+361,Math,Female,18,2-5 hours,2,0,0,13,13,13,C (12-13),Primary (4th grade),Higher education,No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+362,Math,Male,18,2-5 hours,2,1,2,13,12,12,C (12-13),Primary (4th grade),Primary (4th grade),No,No,PASS,PASS,0.96,Low risk,Training,Yes
+363,Math,Female,18,2-5 hours,2,0,0,11,11,10,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,0.99,Low risk,Test (unseen),Yes
+364,Math,Female,17,2-5 hours,2,0,0,16,15,15,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+365,Math,Female,17,2-5 hours,2,0,0,12,11,12,C (12-13),Primary (4th grade),5th-9th grade,No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+366,Math,Male,18,2-5 hours,2,0,4,10,10,10,D (10-11),Primary (4th grade),Secondary,No,Yes,PASS,PASS,0.915,Low risk,Training,Yes
+367,Math,Male,18,5-10 hours,3,0,0,13,13,13,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+368,Math,Female,17,Under 2 hours,1,1,0,7,6,0,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.015,High risk,Training,Yes
+369,Math,Female,18,Under 2 hours,1,0,0,11,10,10,D (10-11),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,0.97,Low risk,Training,Yes
+370,Math,Female,18,2-5 hours,2,0,10,14,12,11,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+371,Math,Female,19,2-5 hours,2,2,4,7,7,9,F (0-9),Secondary,5th-9th grade,No,Yes,FAIL,FAIL,0.02,High risk,Training,Yes
+372,Math,Male,18,Under 2 hours,1,0,3,14,12,12,C (12-13),Primary (4th grade),5th-9th grade,Yes,No,PASS,PASS,0.965,Low risk,Test (unseen),Yes
+373,Math,Female,17,5-10 hours,3,0,8,13,11,11,D (10-11),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,0.975,Low risk,Test (unseen),Yes
+374,Math,Female,17,Under 2 hours,1,0,14,6,5,5,F (0-9),Primary (4th grade),5th-9th grade,Yes,Yes,FAIL,FAIL,0.0,High risk,Training,Yes
+375,Math,Female,18,5-10 hours,3,0,0,19,18,19,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+376,Math,Female,18,5-10 hours,3,0,2,8,8,10,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,FAIL,0.23,High risk,Test (unseen),No
+377,Math,Female,20,5-10 hours,3,2,4,15,14,15,B (14-15),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,0.975,Low risk,Training,Yes
+378,Math,Female,18,2-5 hours,2,0,4,8,9,10,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,0.795,Medium risk,Training,Yes
+379,Math,Female,18,2-5 hours,2,0,0,15,15,15,B (14-15),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+380,Math,Female,17,2-5 hours,2,0,17,10,10,10,D (10-11),Secondary,Primary (4th grade),Yes,Yes,PASS,PASS,0.935,Low risk,Training,Yes
+381,Math,Male,18,2-5 hours,2,0,4,15,14,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+382,Math,Male,18,Under 2 hours,1,0,5,7,6,7,F (0-9),5th-9th grade,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.04,High risk,Training,Yes
+383,Math,Male,17,2-5 hours,2,0,2,11,11,10,D (10-11),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+384,Math,Male,19,Under 2 hours,1,1,0,6,5,0,F (0-9),Primary (4th grade),Primary (4th grade),No,Yes,FAIL,FAIL,0.02,High risk,Test (unseen),Yes
+385,Math,Male,18,Under 2 hours,1,1,14,6,5,5,F (0-9),Higher education,5th-9th grade,No,Yes,FAIL,FAIL,0.035,High risk,Training,Yes
+386,Math,Female,18,5-10 hours,3,0,2,10,9,10,D (10-11),5th-9th grade,5th-9th grade,No,Yes,PASS,FAIL,0.325,High risk,Test (unseen),No
+387,Math,Female,18,Under 2 hours,1,0,7,6,5,6,F (0-9),Higher education,Higher education,Yes,Yes,FAIL,FAIL,0.04,High risk,Training,Yes
+388,Math,Female,19,5-10 hours,3,1,0,7,5,0,F (0-9),5th-9th grade,Secondary,Yes,Yes,FAIL,FAIL,0.02,High risk,Training,Yes
+389,Math,Female,18,2-5 hours,2,0,0,7,9,8,F (0-9),Secondary,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.08,High risk,Training,Yes
+390,Math,Female,18,2-5 hours,2,1,0,6,5,0,F (0-9),Primary (4th grade),Primary (4th grade),No,Yes,FAIL,FAIL,0.06,High risk,Training,Yes
+391,Math,Male,20,2-5 hours,2,2,11,9,9,9,F (0-9),5th-9th grade,5th-9th grade,No,Yes,FAIL,FAIL,0.175,High risk,Training,Yes
+392,Math,Male,17,Under 2 hours,1,0,3,14,16,16,A (16-20),Secondary,Primary (4th grade),Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+393,Math,Male,21,Under 2 hours,1,3,3,10,8,7,F (0-9),Primary (4th grade),Primary (4th grade),No,Yes,FAIL,FAIL,0.16,High risk,Training,Yes
+394,Math,Male,18,Under 2 hours,1,0,0,11,12,10,D (10-11),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+395,Math,Male,19,Under 2 hours,1,0,5,8,9,9,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.41,High risk,Test (unseen),Yes
+396,Portuguese,Female,18,2-5 hours,2,0,4,0,11,11,D (10-11),Higher education,Higher education,No,Yes,PASS,PASS,0.9,Low risk,Training,Yes
+397,Portuguese,Female,17,2-5 hours,2,0,2,9,11,11,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.965,Low risk,Training,Yes
+398,Portuguese,Female,15,2-5 hours,2,0,6,12,13,12,C (12-13),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+399,Portuguese,Female,15,5-10 hours,3,0,0,14,14,14,B (14-15),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+400,Portuguese,Female,16,2-5 hours,2,0,0,11,13,13,C (12-13),Secondary,Secondary,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+401,Portuguese,Male,16,2-5 hours,2,0,6,12,12,13,C (12-13),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+402,Portuguese,Male,16,2-5 hours,2,0,0,13,12,13,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+403,Portuguese,Female,17,2-5 hours,2,0,2,10,13,13,C (12-13),Higher education,Higher education,No,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+404,Portuguese,Male,15,2-5 hours,2,0,0,15,16,17,A (16-20),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+405,Portuguese,Male,15,2-5 hours,2,0,0,12,12,13,C (12-13),Secondary,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+406,Portuguese,Female,15,2-5 hours,2,0,2,14,14,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+407,Portuguese,Female,15,5-10 hours,3,0,0,10,12,13,C (12-13),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.99,Low risk,Test (unseen),Yes
+408,Portuguese,Male,15,Under 2 hours,1,0,0,12,13,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+409,Portuguese,Male,15,2-5 hours,2,0,0,12,12,13,C (12-13),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+410,Portuguese,Male,15,5-10 hours,3,0,0,14,14,15,B (14-15),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+411,Portuguese,Female,16,Under 2 hours,1,0,6,17,17,17,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+412,Portuguese,Female,16,5-10 hours,3,0,10,13,13,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+413,Portuguese,Female,16,2-5 hours,2,0,2,13,14,14,B (14-15),Secondary,Secondary,No,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+414,Portuguese,Male,17,Under 2 hours,1,3,2,8,8,7,F (0-9),Secondary,5th-9th grade,Yes,Yes,FAIL,FAIL,0.29,High risk,Test (unseen),Yes
+415,Portuguese,Male,16,Under 2 hours,1,0,6,12,12,12,C (12-13),Higher education,Secondary,Yes,Yes,PASS,PASS,0.99,Low risk,Test (unseen),Yes
+416,Portuguese,Male,15,2-5 hours,2,0,0,12,13,14,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+417,Portuguese,Male,15,Under 2 hours,1,0,0,11,12,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+418,Portuguese,Male,16,2-5 hours,2,0,0,12,13,14,B (14-15),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+419,Portuguese,Male,16,2-5 hours,2,0,2,10,10,10,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.98,Low risk,Test (unseen),Yes
+420,Portuguese,Female,15,5-10 hours,3,0,2,10,11,10,D (10-11),5th-9th grade,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+421,Portuguese,Female,16,Under 2 hours,1,0,6,10,11,12,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+422,Portuguese,Male,15,Under 2 hours,1,0,8,11,12,12,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+423,Portuguese,Male,15,Under 2 hours,1,0,0,11,11,11,D (10-11),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+424,Portuguese,Male,16,2-5 hours,2,0,2,12,12,13,C (12-13),Secondary,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+425,Portuguese,Male,16,2-5 hours,2,0,4,12,11,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+426,Portuguese,Male,15,2-5 hours,2,0,0,10,11,11,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+427,Portuguese,Male,15,2-5 hours,2,0,2,15,15,15,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+428,Portuguese,Male,15,2-5 hours,2,0,0,13,14,15,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+429,Portuguese,Male,15,2-5 hours,2,0,0,13,12,12,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+430,Portuguese,Male,16,Under 2 hours,1,0,4,12,12,12,C (12-13),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+431,Portuguese,Female,15,Under 2 hours,1,0,4,11,11,11,D (10-11),5th-9th grade,Secondary,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+432,Portuguese,Male,15,5-10 hours,3,0,0,14,14,14,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+433,Portuguese,Male,16,5-10 hours,3,0,4,13,13,13,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+434,Portuguese,Female,15,5-10 hours,3,0,2,11,12,12,C (12-13),Secondary,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+435,Portuguese,Female,15,Under 2 hours,1,0,8,14,13,12,C (12-13),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,0.975,Low risk,Test (unseen),Yes
+436,Portuguese,Female,16,2-5 hours,2,0,16,11,11,10,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+437,Portuguese,Male,15,Under 2 hours,1,0,8,10,11,11,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+438,Portuguese,Male,15,2-5 hours,2,0,0,14,15,15,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+439,Portuguese,Male,15,Under 2 hours,1,0,0,9,10,10,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.83,Low risk,Training,Yes
+440,Portuguese,Female,16,2-5 hours,2,1,14,10,11,11,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.915,Low risk,Training,Yes
+441,Portuguese,Female,15,2-5 hours,2,0,4,10,11,11,D (10-11),Higher education,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+442,Portuguese,Female,16,2-5 hours,2,0,6,13,12,13,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+443,Portuguese,Male,16,Over 10 hours,4,0,2,17,17,17,A (16-20),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+444,Portuguese,Male,15,2-5 hours,2,0,4,11,12,13,C (12-13),Higher education,5th-9th grade,No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+445,Portuguese,Female,15,2-5 hours,2,0,2,13,12,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+446,Portuguese,Female,16,2-5 hours,2,0,0,14,13,13,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+447,Portuguese,Female,15,2-5 hours,2,0,0,16,14,16,A (16-20),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+448,Portuguese,Male,15,Under 2 hours,1,0,4,10,9,9,F (0-9),Higher education,5th-9th grade,No,Yes,FAIL,FAIL,0.335,High risk,Training,Yes
+449,Portuguese,Female,15,Under 2 hours,1,0,0,13,12,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+450,Portuguese,Female,15,Under 2 hours,1,0,0,13,12,13,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+451,Portuguese,Female,16,2-5 hours,2,0,2,12,13,12,C (12-13),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+452,Portuguese,Female,15,2-5 hours,2,0,0,15,14,15,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+453,Portuguese,Male,15,2-5 hours,2,0,8,15,15,16,A (16-20),Higher education,Higher education,No,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+454,Portuguese,Male,15,2-5 hours,2,0,0,14,13,14,B (14-15),Primary (4th grade),5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+455,Portuguese,Female,16,2-5 hours,2,0,2,16,15,16,A (16-20),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+456,Portuguese,Female,16,2-5 hours,2,0,0,17,16,16,A (16-20),Higher education,Higher education,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+457,Portuguese,Female,16,Under 2 hours,1,0,0,10,10,16,A (16-20),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.85,Low risk,Training,Yes
+458,Portuguese,Female,16,2-5 hours,2,0,0,13,13,10,D (10-11),Primary (4th grade),5th-9th grade,Yes,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+459,Portuguese,Female,16,5-10 hours,3,0,0,14,13,13,C (12-13),Higher education,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+460,Portuguese,Female,15,2-5 hours,2,0,0,13,12,12,C (12-13),Higher education,Secondary,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+461,Portuguese,Female,16,2-5 hours,2,0,2,16,15,16,A (16-20),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+462,Portuguese,Male,15,Over 10 hours,4,0,0,11,12,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+463,Portuguese,Female,16,Over 10 hours,4,0,0,10,9,10,D (10-11),Secondary,Primary (4th grade),Yes,Yes,PASS,PASS,0.9,Low risk,Training,Yes
+464,Portuguese,Female,15,2-5 hours,2,0,0,11,10,11,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+465,Portuguese,Female,15,Over 10 hours,4,0,6,15,15,15,B (14-15),Secondary,Primary (4th grade),Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+466,Portuguese,Male,16,Over 10 hours,4,0,2,13,11,11,D (10-11),Secondary,Primary (4th grade),Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+467,Portuguese,Male,15,Over 10 hours,4,0,0,11,9,10,D (10-11),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,0.95,Low risk,Training,Yes
+468,Portuguese,Female,15,2-5 hours,2,0,2,13,11,11,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+469,Portuguese,Male,16,Under 2 hours,1,0,0,13,13,14,B (14-15),Secondary,Primary (4th grade),No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+470,Portuguese,Female,16,2-5 hours,2,0,4,11,11,11,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+471,Portuguese,Male,15,2-5 hours,2,0,0,11,11,11,D (10-11),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+472,Portuguese,Male,15,Over 10 hours,4,0,0,12,11,11,D (10-11),Higher education,None,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+473,Portuguese,Female,16,Over 10 hours,4,0,1,13,13,13,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+474,Portuguese,Male,17,Under 2 hours,1,3,0,9,9,10,D (10-11),5th-9th grade,Primary (4th grade),Yes,No,PASS,PASS,0.59,Medium risk,Test (unseen),Yes
+475,Portuguese,Female,16,2-5 hours,2,0,14,12,11,11,D (10-11),Secondary,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+476,Portuguese,Male,15,Under 2 hours,1,0,0,11,11,12,C (12-13),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+477,Portuguese,Male,15,5-10 hours,3,0,2,10,9,9,F (0-9),5th-9th grade,Secondary,Yes,Yes,FAIL,FAIL,0.315,High risk,Training,Yes
+478,Portuguese,Female,15,2-5 hours,2,0,4,12,11,11,D (10-11),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+479,Portuguese,Male,15,2-5 hours,2,0,2,13,12,13,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+480,Portuguese,Female,15,2-5 hours,2,0,2,13,12,12,C (12-13),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+481,Portuguese,Female,15,2-5 hours,2,0,4,12,11,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+482,Portuguese,Female,16,2-5 hours,2,0,6,13,11,11,D (10-11),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+483,Portuguese,Female,15,5-10 hours,3,0,4,15,15,15,B (14-15),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+484,Portuguese,Male,16,2-5 hours,2,0,6,12,10,11,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+485,Portuguese,Male,16,2-5 hours,2,0,6,9,9,10,D (10-11),Higher education,Higher education,No,Yes,PASS,PASS,0.845,Low risk,Training,Yes
+486,Portuguese,Female,16,5-10 hours,3,0,2,9,11,11,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,0.97,Low risk,Training,Yes
+487,Portuguese,Female,15,Under 2 hours,1,0,6,14,13,13,C (12-13),Higher education,Secondary,Yes,Yes,PASS,PASS,0.98,Low risk,Test (unseen),Yes
+488,Portuguese,Female,16,2-5 hours,2,0,0,12,13,12,C (12-13),Secondary,Primary (4th grade),No,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+489,Portuguese,Female,16,2-5 hours,2,0,2,13,14,14,B (14-15),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+490,Portuguese,Male,15,Over 10 hours,4,0,2,11,12,12,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+491,Portuguese,Female,15,Over 10 hours,4,0,4,13,13,13,C (12-13),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+492,Portuguese,Male,16,Under 2 hours,1,0,6,9,11,11,D (10-11),Higher education,Secondary,Yes,Yes,PASS,PASS,0.965,Low risk,Training,Yes
+493,Portuguese,Female,16,2-5 hours,2,0,0,13,12,12,C (12-13),5th-9th grade,Primary (4th grade),No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+494,Portuguese,Female,16,Under 2 hours,1,0,4,12,13,13,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+495,Portuguese,Female,16,5-10 hours,3,0,2,12,13,13,C (12-13),Higher education,Secondary,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+496,Portuguese,Male,16,Under 2 hours,1,0,12,9,9,8,F (0-9),Higher education,Higher education,Yes,Yes,FAIL,FAIL,0.17,High risk,Training,Yes
+497,Portuguese,Male,16,5-10 hours,3,0,0,16,16,16,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+498,Portuguese,Male,15,Under 2 hours,1,0,2,12,13,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+499,Portuguese,Female,15,2-5 hours,2,0,16,11,10,10,D (10-11),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,0.935,Low risk,Test (unseen),Yes
+500,Portuguese,Male,15,2-5 hours,2,0,0,16,16,16,A (16-20),Secondary,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+501,Portuguese,Female,15,Over 10 hours,4,0,10,10,10,10,D (10-11),Secondary,Secondary,No,Yes,PASS,PASS,0.975,Low risk,Training,Yes
+502,Portuguese,Female,15,Over 10 hours,4,0,4,10,10,10,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.96,Low risk,Training,Yes
+503,Portuguese,Male,16,5-10 hours,3,0,4,13,14,14,B (14-15),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+504,Portuguese,Male,15,Over 10 hours,4,0,8,12,10,11,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+505,Portuguese,Female,16,5-10 hours,3,0,2,15,15,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+506,Portuguese,Male,15,Under 2 hours,1,0,4,13,14,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+507,Portuguese,Female,16,5-10 hours,3,0,4,11,11,11,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+508,Portuguese,Female,16,2-5 hours,2,1,12,8,10,10,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.91,Low risk,Training,Yes
+509,Portuguese,Male,15,Under 2 hours,1,0,10,18,17,18,A (16-20),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+510,Portuguese,Male,15,2-5 hours,2,0,4,10,9,10,D (10-11),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.825,Low risk,Training,Yes
+511,Portuguese,Male,16,2-5 hours,2,0,6,16,14,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+512,Portuguese,Male,15,2-5 hours,2,0,4,16,15,16,A (16-20),Higher education,Higher education,No,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+513,Portuguese,Male,16,Under 2 hours,1,0,6,14,14,15,B (14-15),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+514,Portuguese,Male,17,2-5 hours,2,1,14,12,11,11,D (10-11),Primary (4th grade),Secondary,Yes,Yes,PASS,PASS,0.975,Low risk,Training,Yes
+515,Portuguese,Male,15,Under 2 hours,1,0,2,14,13,14,B (14-15),Secondary,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+516,Portuguese,Female,15,2-5 hours,2,0,0,14,14,14,B (14-15),Primary (4th grade),5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+517,Portuguese,Male,15,Over 10 hours,4,0,6,14,13,13,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+518,Portuguese,Female,16,2-5 hours,2,0,2,14,12,13,C (12-13),5th-9th grade,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+519,Portuguese,Male,16,Under 2 hours,1,0,4,12,13,13,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+520,Portuguese,Female,16,2-5 hours,2,0,0,12,11,11,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+521,Portuguese,Male,15,Under 2 hours,1,0,2,9,9,9,F (0-9),Secondary,Higher education,Yes,Yes,FAIL,FAIL,0.18,High risk,Training,Yes
+522,Portuguese,Female,15,2-5 hours,2,0,0,10,11,11,D (10-11),Secondary,Higher education,Yes,Yes,PASS,PASS,0.97,Low risk,Training,Yes
+523,Portuguese,Female,19,2-5 hours,2,2,0,9,10,11,D (10-11),None,Primary (4th grade),No,No,PASS,PASS,0.835,Low risk,Training,Yes
+524,Portuguese,Male,16,Under 2 hours,1,0,8,14,14,15,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+525,Portuguese,Male,16,5-10 hours,3,0,4,13,12,13,C (12-13),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+526,Portuguese,Female,15,5-10 hours,3,0,0,10,11,12,C (12-13),Secondary,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+527,Portuguese,Female,18,2-5 hours,2,3,10,10,9,8,F (0-9),5th-9th grade,Primary (4th grade),Yes,No,FAIL,FAIL,0.205,High risk,Training,Yes
+528,Portuguese,Female,17,Under 2 hours,1,0,8,11,10,11,D (10-11),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.98,Low risk,Test (unseen),Yes
+529,Portuguese,Female,15,Under 2 hours,1,0,6,11,12,13,C (12-13),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+530,Portuguese,Female,17,Under 2 hours,1,0,2,13,12,12,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+531,Portuguese,Female,16,Under 2 hours,1,0,12,15,13,14,B (14-15),Secondary,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+532,Portuguese,Male,16,Under 2 hours,1,0,4,9,9,11,D (10-11),5th-9th grade,Primary (4th grade),No,Yes,PASS,PASS,0.87,Low risk,Training,Yes
+533,Portuguese,Female,16,Under 2 hours,1,1,12,13,11,11,D (10-11),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+534,Portuguese,Male,15,2-5 hours,2,0,2,12,11,11,D (10-11),Secondary,Higher education,No,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+535,Portuguese,Female,15,5-10 hours,3,0,4,13,14,15,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+536,Portuguese,Male,17,2-5 hours,2,0,2,10,9,10,D (10-11),Secondary,Higher education,No,Yes,PASS,PASS,0.765,Medium risk,Test (unseen),Yes
+537,Portuguese,Female,16,2-5 hours,2,0,0,14,13,13,C (12-13),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+538,Portuguese,Male,18,Under 2 hours,1,0,2,11,11,12,C (12-13),Secondary,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+539,Portuguese,Female,18,5-10 hours,3,0,10,12,11,11,D (10-11),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+540,Portuguese,Female,16,Under 2 hours,1,0,8,12,11,11,D (10-11),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+541,Portuguese,Female,16,Under 2 hours,1,0,4,9,9,10,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,0.855,Low risk,Training,Yes
+542,Portuguese,Male,16,2-5 hours,2,2,0,10,10,10,D (10-11),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,0.97,Low risk,Training,Yes
+543,Portuguese,Female,15,Under 2 hours,1,0,6,13,14,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+544,Portuguese,Female,15,Under 2 hours,1,1,2,8,9,9,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.14,High risk,Training,Yes
+545,Portuguese,Male,15,Over 10 hours,4,0,6,9,11,11,D (10-11),Higher education,Secondary,Yes,Yes,PASS,PASS,0.875,Low risk,Test (unseen),Yes
+546,Portuguese,Female,15,2-5 hours,2,0,24,9,8,9,F (0-9),Secondary,Secondary,No,Yes,FAIL,FAIL,0.135,High risk,Training,Yes
+547,Portuguese,Male,16,5-10 hours,3,0,0,15,13,13,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+548,Portuguese,Male,16,Under 2 hours,1,0,4,12,11,11,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+549,Portuguese,Female,15,5-10 hours,3,0,2,13,13,13,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+550,Portuguese,Female,16,Under 2 hours,1,0,4,10,11,11,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+551,Portuguese,Male,17,Under 2 hours,1,0,22,9,7,6,F (0-9),5th-9th grade,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.115,High risk,Training,Yes
+552,Portuguese,Female,15,2-5 hours,2,0,0,12,12,12,C (12-13),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+553,Portuguese,Female,15,Under 2 hours,1,0,0,11,10,10,D (10-11),5th-9th grade,Primary (4th grade),Yes,No,PASS,PASS,0.895,Low risk,Training,Yes
+554,Portuguese,Female,15,2-5 hours,2,1,2,11,11,11,D (10-11),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,0.925,Low risk,Test (unseen),Yes
+555,Portuguese,Female,15,2-5 hours,2,0,6,13,12,13,C (12-13),Primary (4th grade),5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+556,Portuguese,Female,15,2-5 hours,2,0,6,11,11,11,D (10-11),Primary (4th grade),5th-9th grade,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+557,Portuguese,Male,16,Under 2 hours,1,0,16,9,9,8,F (0-9),Higher education,Higher education,Yes,No,FAIL,FAIL,0.24,High risk,Training,Yes
+558,Portuguese,Male,15,Under 2 hours,1,0,0,12,11,11,D (10-11),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.965,Low risk,Training,Yes
+559,Portuguese,Male,18,Under 2 hours,1,2,0,11,9,0,F (0-9),Primary (4th grade),Primary (4th grade),Yes,No,FAIL,FAIL,0.175,High risk,Training,Yes
+560,Portuguese,Male,16,Under 2 hours,1,1,6,9,10,10,D (10-11),5th-9th grade,Primary (4th grade),No,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+561,Portuguese,Female,15,5-10 hours,3,0,2,13,13,13,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+562,Portuguese,Male,19,Under 2 hours,1,0,6,11,9,11,D (10-11),Secondary,5th-9th grade,Yes,No,PASS,PASS,0.915,Low risk,Training,Yes
+563,Portuguese,Female,17,Under 2 hours,1,0,0,13,13,13,C (12-13),Higher education,Higher education,No,Yes,PASS,PASS,0.99,Low risk,Test (unseen),Yes
+564,Portuguese,Male,15,2-5 hours,2,0,0,7,8,8,F (0-9),5th-9th grade,Secondary,No,Yes,FAIL,FAIL,0.095,High risk,Training,Yes
+565,Portuguese,Male,17,Under 2 hours,1,3,14,9,8,10,D (10-11),Primary (4th grade),5th-9th grade,No,Yes,PASS,PASS,0.785,Medium risk,Training,Yes
+566,Portuguese,Female,18,Under 2 hours,1,3,6,11,10,11,D (10-11),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,0.96,Low risk,Training,Yes
+567,Portuguese,Male,16,Under 2 hours,1,0,4,12,10,11,D (10-11),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+568,Portuguese,Male,16,2-5 hours,2,1,0,10,10,1,F (0-9),Secondary,Secondary,Yes,Yes,FAIL,FAIL,0.37,High risk,Training,Yes
+569,Portuguese,Male,16,Under 2 hours,1,2,0,9,8,10,D (10-11),Primary (4th grade),5th-9th grade,Yes,Yes,PASS,PASS,0.72,Medium risk,Training,Yes
+570,Portuguese,Male,17,Under 2 hours,1,1,8,8,8,9,F (0-9),5th-9th grade,Primary (4th grade),Yes,No,FAIL,FAIL,0.04,High risk,Training,Yes
+571,Portuguese,Male,17,2-5 hours,2,2,4,7,6,8,F (0-9),Secondary,5th-9th grade,Yes,Yes,FAIL,FAIL,0.075,High risk,Training,Yes
+572,Portuguese,Male,15,Under 2 hours,1,0,2,8,9,10,D (10-11),Primary (4th grade),5th-9th grade,No,Yes,PASS,PASS,0.775,Medium risk,Training,Yes
+573,Portuguese,Male,16,Under 2 hours,1,1,2,9,8,8,F (0-9),Primary (4th grade),Secondary,Yes,No,FAIL,FAIL,0.135,High risk,Training,Yes
+574,Portuguese,Male,17,2-5 hours,2,0,0,8,8,8,F (0-9),Primary (4th grade),Primary (4th grade),No,No,FAIL,FAIL,0.06,High risk,Training,Yes
+575,Portuguese,Male,17,Under 2 hours,1,3,10,8,7,8,F (0-9),Secondary,5th-9th grade,No,No,FAIL,FAIL,0.13,High risk,Training,Yes
+576,Portuguese,Male,16,2-5 hours,2,0,0,9,10,11,D (10-11),5th-9th grade,5th-9th grade,Yes,No,PASS,PASS,0.885,Low risk,Training,Yes
+577,Portuguese,Female,16,2-5 hours,2,0,0,17,17,18,A (16-20),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+578,Portuguese,Female,16,2-5 hours,2,0,0,12,12,13,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+579,Portuguese,Female,16,2-5 hours,2,0,0,16,16,17,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+580,Portuguese,Male,16,Under 2 hours,1,1,4,9,9,10,D (10-11),Secondary,Higher education,Yes,Yes,PASS,PASS,0.77,Medium risk,Training,Yes
+581,Portuguese,Male,16,2-5 hours,2,0,0,16,17,18,A (16-20),Primary (4th grade),None,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+582,Portuguese,Male,17,2-5 hours,2,0,0,11,9,10,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,0.925,Low risk,Training,Yes
+583,Portuguese,Female,16,2-5 hours,2,0,0,14,13,13,C (12-13),Primary (4th grade),Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+584,Portuguese,Female,16,2-5 hours,2,0,0,14,14,15,B (14-15),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+585,Portuguese,Male,17,2-5 hours,2,0,0,10,11,11,D (10-11),Higher education,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+586,Portuguese,Female,16,2-5 hours,2,0,0,13,12,14,B (14-15),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+587,Portuguese,Male,17,2-5 hours,2,0,4,11,9,10,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,0.95,Low risk,Training,Yes
+588,Portuguese,Male,16,Under 2 hours,1,0,8,10,9,11,D (10-11),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,0.895,Low risk,Training,Yes
+589,Portuguese,Male,17,2-5 hours,2,0,4,11,11,13,C (12-13),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+590,Portuguese,Male,16,2-5 hours,2,0,4,11,10,11,D (10-11),Higher education,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+591,Portuguese,Male,16,2-5 hours,2,0,0,11,12,13,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+592,Portuguese,Female,17,2-5 hours,2,0,0,17,18,17,A (16-20),5th-9th grade,Higher education,No,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+593,Portuguese,Female,17,2-5 hours,2,0,32,14,13,14,B (14-15),Secondary,Secondary,Yes,Yes,PASS,PASS,0.97,Low risk,Training,Yes
+594,Portuguese,Female,16,2-5 hours,2,0,8,14,15,16,A (16-20),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+595,Portuguese,Male,17,2-5 hours,2,0,6,11,13,14,B (14-15),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+596,Portuguese,Male,16,Under 2 hours,1,0,0,10,9,11,D (10-11),Primary (4th grade),5th-9th grade,Yes,Yes,PASS,PASS,0.92,Low risk,Training,Yes
+597,Portuguese,Male,16,2-5 hours,2,0,0,13,14,16,A (16-20),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+598,Portuguese,Female,17,2-5 hours,2,0,10,12,13,14,B (14-15),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+599,Portuguese,Male,17,2-5 hours,2,0,6,9,9,10,D (10-11),Primary (4th grade),5th-9th grade,No,Yes,PASS,PASS,0.93,Low risk,Training,Yes
+600,Portuguese,Female,16,2-5 hours,2,0,6,12,12,13,C (12-13),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+601,Portuguese,Female,17,2-5 hours,2,0,0,12,11,12,C (12-13),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+602,Portuguese,Male,17,2-5 hours,2,0,16,10,11,12,C (12-13),Primary (4th grade),5th-9th grade,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+603,Portuguese,Male,16,Under 2 hours,1,0,0,11,10,10,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+604,Portuguese,Male,16,Under 2 hours,1,0,0,13,12,12,C (12-13),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+605,Portuguese,Female,17,2-5 hours,2,0,8,14,15,16,A (16-20),5th-9th grade,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+606,Portuguese,Male,17,Under 2 hours,1,0,4,13,13,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+607,Portuguese,Male,16,Under 2 hours,1,0,16,10,11,12,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+608,Portuguese,Female,17,Under 2 hours,1,1,30,14,15,16,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,0.955,Low risk,Test (unseen),Yes
+609,Portuguese,Female,16,2-5 hours,2,0,0,11,10,11,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+610,Portuguese,Female,16,2-5 hours,2,0,2,14,14,15,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+611,Portuguese,Female,16,2-5 hours,2,0,4,11,12,12,C (12-13),5th-9th grade,Secondary,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+612,Portuguese,Female,17,2-5 hours,2,0,0,14,15,15,B (14-15),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+613,Portuguese,Female,17,Under 2 hours,1,0,21,13,13,13,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+614,Portuguese,Female,16,Over 10 hours,4,0,6,13,13,13,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+615,Portuguese,Female,17,5-10 hours,3,1,14,8,9,8,F (0-9),Secondary,Higher education,Yes,Yes,FAIL,FAIL,0.11,High risk,Training,Yes
+616,Portuguese,Female,16,2-5 hours,2,0,2,11,11,12,C (12-13),Secondary,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+617,Portuguese,Female,16,2-5 hours,2,0,4,14,15,15,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+618,Portuguese,Female,16,Under 2 hours,1,0,2,12,13,13,C (12-13),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+619,Portuguese,Female,17,5-10 hours,3,0,0,11,12,12,C (12-13),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+620,Portuguese,Female,19,Over 10 hours,4,0,4,12,12,12,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+621,Portuguese,Male,17,2-5 hours,2,0,15,13,12,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+622,Portuguese,Female,16,2-5 hours,2,0,0,13,13,13,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+623,Portuguese,Male,18,2-5 hours,2,0,10,12,11,11,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+624,Portuguese,Female,17,Under 2 hours,1,0,6,12,11,11,D (10-11),Higher education,Higher education,No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+625,Portuguese,Female,17,2-5 hours,2,0,2,14,16,15,B (14-15),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+626,Portuguese,Female,17,2-5 hours,2,0,16,11,9,10,D (10-11),Higher education,Secondary,Yes,Yes,PASS,PASS,0.735,Medium risk,Test (unseen),Yes
+627,Portuguese,Male,18,2-5 hours,2,0,10,10,10,10,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+628,Portuguese,Female,17,Under 2 hours,1,0,4,12,13,13,C (12-13),5th-9th grade,Secondary,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+629,Portuguese,Female,17,5-10 hours,3,0,0,12,12,13,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+630,Portuguese,Female,17,2-5 hours,2,0,0,11,10,11,D (10-11),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.985,Low risk,Test (unseen),Yes
+631,Portuguese,Female,17,5-10 hours,3,0,12,12,12,12,C (12-13),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+632,Portuguese,Female,16,2-5 hours,2,0,0,13,13,14,B (14-15),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+633,Portuguese,Male,18,2-5 hours,2,3,9,10,9,10,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.865,Low risk,Training,Yes
+634,Portuguese,Female,16,5-10 hours,3,0,4,15,16,16,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+635,Portuguese,Female,18,2-5 hours,2,0,4,8,8,8,F (0-9),Secondary,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.325,High risk,Test (unseen),Yes
+636,Portuguese,Female,17,2-5 hours,2,0,2,17,18,17,A (16-20),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+637,Portuguese,Male,17,2-5 hours,2,0,0,10,11,11,D (10-11),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+638,Portuguese,Male,18,2-5 hours,2,0,2,9,10,11,D (10-11),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.885,Low risk,Training,Yes
+639,Portuguese,Female,17,5-10 hours,3,0,0,15,15,16,A (16-20),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+640,Portuguese,Female,17,2-5 hours,2,0,0,14,12,12,C (12-13),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+641,Portuguese,Male,17,2-5 hours,2,0,0,12,13,13,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+642,Portuguese,Male,17,2-5 hours,2,0,0,13,13,13,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+643,Portuguese,Male,16,2-5 hours,2,0,0,13,13,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+644,Portuguese,Male,16,2-5 hours,2,0,2,9,9,9,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.25,High risk,Training,Yes
+645,Portuguese,Male,16,5-10 hours,3,0,0,12,12,12,C (12-13),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+646,Portuguese,Male,17,2-5 hours,2,0,0,16,16,16,A (16-20),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+647,Portuguese,Female,16,Under 2 hours,1,0,4,9,10,10,D (10-11),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.95,Low risk,Training,Yes
+648,Portuguese,Female,16,2-5 hours,2,0,0,14,13,13,C (12-13),Higher education,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+649,Portuguese,Female,18,2-5 hours,2,1,18,10,10,10,D (10-11),5th-9th grade,Higher education,Yes,Yes,PASS,PASS,0.955,Low risk,Training,Yes
+650,Portuguese,Female,18,2-5 hours,2,1,16,9,8,10,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.77,Medium risk,Training,Yes
+651,Portuguese,Female,18,Under 2 hours,1,1,14,8,7,7,F (0-9),Secondary,Secondary,Yes,No,FAIL,FAIL,0.18,High risk,Test (unseen),Yes
+652,Portuguese,Male,18,Under 2 hours,1,1,26,7,8,8,F (0-9),5th-9th grade,5th-9th grade,Yes,No,FAIL,FAIL,0.06,High risk,Training,Yes
+653,Portuguese,Male,17,Under 2 hours,1,0,6,10,8,9,F (0-9),Higher education,Higher education,Yes,Yes,FAIL,FAIL,0.245,High risk,Training,Yes
+654,Portuguese,Female,17,2-5 hours,2,0,4,14,14,15,B (14-15),Secondary,5th-9th grade,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+655,Portuguese,Female,17,5-10 hours,3,0,10,11,10,10,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+656,Portuguese,Female,16,Under 2 hours,1,0,4,12,11,11,D (10-11),Primary (4th grade),5th-9th grade,Yes,No,PASS,PASS,0.935,Low risk,Training,Yes
+657,Portuguese,Female,17,2-5 hours,2,0,2,13,13,13,C (12-13),5th-9th grade,Primary (4th grade),No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+658,Portuguese,Female,17,Under 2 hours,1,1,14,9,9,8,F (0-9),Primary (4th grade),Higher education,Yes,Yes,FAIL,FAIL,0.14,High risk,Training,Yes
+659,Portuguese,Male,18,2-5 hours,2,0,16,8,7,8,F (0-9),5th-9th grade,5th-9th grade,Yes,No,FAIL,FAIL,0.13,High risk,Training,Yes
+660,Portuguese,Female,17,Under 2 hours,1,1,8,11,9,10,D (10-11),5th-9th grade,5th-9th grade,Yes,No,PASS,PASS,0.57,Medium risk,Test (unseen),Yes
+661,Portuguese,Female,17,5-10 hours,3,0,4,15,14,15,B (14-15),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+662,Portuguese,Female,17,2-5 hours,2,0,4,15,14,14,B (14-15),Higher education,5th-9th grade,No,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+663,Portuguese,Male,17,2-5 hours,2,0,8,15,15,15,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+664,Portuguese,Male,17,2-5 hours,2,0,0,12,12,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+665,Portuguese,Male,16,Under 2 hours,1,0,7,14,14,15,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+666,Portuguese,Male,16,Under 2 hours,1,0,4,14,15,15,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+667,Portuguese,Female,17,2-5 hours,2,0,2,11,11,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,0.99,Low risk,Test (unseen),Yes
+668,Portuguese,Male,17,5-10 hours,3,0,2,13,14,15,B (14-15),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+669,Portuguese,Female,17,5-10 hours,3,0,10,11,11,11,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+670,Portuguese,Female,17,2-5 hours,2,0,10,10,9,10,D (10-11),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,0.94,Low risk,Training,Yes
+671,Portuguese,Female,18,5-10 hours,3,0,10,12,10,11,D (10-11),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+672,Portuguese,Male,16,Under 2 hours,1,0,7,15,16,16,A (16-20),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+673,Portuguese,Female,17,2-5 hours,2,0,4,11,10,11,D (10-11),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+674,Portuguese,Male,17,Under 2 hours,1,0,2,9,12,13,C (12-13),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,0.925,Low risk,Test (unseen),Yes
+675,Portuguese,Male,22,Under 2 hours,1,3,12,7,8,5,F (0-9),Secondary,Primary (4th grade),Yes,No,FAIL,FAIL,0.07,High risk,Training,Yes
+676,Portuguese,Male,18,2-5 hours,2,0,8,10,9,10,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,0.92,Low risk,Training,Yes
+677,Portuguese,Male,16,Under 2 hours,1,0,0,11,12,11,D (10-11),None,5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+678,Portuguese,Male,18,Under 2 hours,1,0,8,7,8,7,F (0-9),Secondary,5th-9th grade,Yes,No,FAIL,FAIL,0.165,High risk,Test (unseen),Yes
+679,Portuguese,Male,16,2-5 hours,2,1,4,9,11,10,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,0.955,Low risk,Training,Yes
+680,Portuguese,Male,18,Under 2 hours,1,2,4,7,8,6,F (0-9),5th-9th grade,Primary (4th grade),Yes,No,FAIL,FAIL,0.025,High risk,Training,Yes
+681,Portuguese,Male,16,Under 2 hours,1,0,2,14,13,12,C (12-13),5th-9th grade,Primary (4th grade),No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+682,Portuguese,Male,17,Under 2 hours,1,0,0,12,12,13,C (12-13),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+683,Portuguese,Male,17,Under 2 hours,1,1,0,9,10,10,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.925,Low risk,Training,Yes
+684,Portuguese,Female,18,2-5 hours,2,0,2,12,12,13,C (12-13),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+685,Portuguese,Female,17,Over 10 hours,4,0,2,14,15,17,A (16-20),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+686,Portuguese,Female,19,2-5 hours,2,0,0,10,10,11,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+687,Portuguese,Male,18,2-5 hours,2,1,4,11,10,11,D (10-11),5th-9th grade,Primary (4th grade),Yes,No,PASS,PASS,0.915,Low risk,Training,Yes
+688,Portuguese,Female,17,5-10 hours,3,0,2,11,12,14,B (14-15),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+689,Portuguese,Female,18,5-10 hours,3,0,4,11,12,14,B (14-15),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+690,Portuguese,Female,18,2-5 hours,2,0,4,11,11,13,C (12-13),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+691,Portuguese,Male,19,2-5 hours,2,0,4,11,13,14,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+692,Portuguese,Male,18,2-5 hours,2,0,2,16,16,16,A (16-20),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+693,Portuguese,Male,17,Under 2 hours,1,0,0,9,10,10,D (10-11),5th-9th grade,5th-9th grade,No,No,PASS,PASS,0.86,Low risk,Training,Yes
+694,Portuguese,Female,17,Over 10 hours,4,0,2,10,11,12,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+695,Portuguese,Female,20,2-5 hours,2,0,8,10,12,12,C (12-13),5th-9th grade,Primary (4th grade),Yes,No,PASS,PASS,0.96,Low risk,Training,Yes
+696,Portuguese,Female,18,2-5 hours,2,0,2,15,15,15,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+697,Portuguese,Male,18,2-5 hours,2,0,2,10,10,11,D (10-11),Higher education,Secondary,Yes,Yes,PASS,PASS,0.975,Low risk,Test (unseen),Yes
+698,Portuguese,Male,18,5-10 hours,3,0,2,10,11,12,C (12-13),Secondary,5th-9th grade,No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+699,Portuguese,Female,17,5-10 hours,3,0,2,15,12,13,C (12-13),Secondary,Secondary,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+700,Portuguese,Female,18,5-10 hours,3,0,0,11,12,13,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+701,Portuguese,Male,17,Under 2 hours,1,0,8,8,8,9,F (0-9),5th-9th grade,5th-9th grade,Yes,No,FAIL,FAIL,0.07,High risk,Training,Yes
+702,Portuguese,Male,18,2-5 hours,2,0,6,15,16,16,A (16-20),Secondary,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+703,Portuguese,Male,17,2-5 hours,2,0,0,11,11,14,B (14-15),Secondary,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+704,Portuguese,Female,18,2-5 hours,2,0,8,10,11,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+705,Portuguese,Male,18,2-5 hours,2,0,4,10,12,14,B (14-15),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+706,Portuguese,Female,18,2-5 hours,2,0,12,8,9,10,D (10-11),5th-9th grade,Primary (4th grade),Yes,No,PASS,PASS,0.77,Medium risk,Training,Yes
+707,Portuguese,Female,19,2-5 hours,2,0,16,11,12,12,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,0.99,Low risk,Test (unseen),Yes
+708,Portuguese,Female,18,Over 10 hours,4,0,10,16,16,16,A (16-20),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+709,Portuguese,Female,18,2-5 hours,2,0,2,13,13,13,C (12-13),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+710,Portuguese,Male,17,2-5 hours,2,0,2,16,17,18,A (16-20),Primary (4th grade),5th-9th grade,No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+711,Portuguese,Female,18,2-5 hours,2,0,8,14,14,15,B (14-15),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+712,Portuguese,Female,17,2-5 hours,2,0,6,15,16,16,A (16-20),5th-9th grade,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+713,Portuguese,Female,17,2-5 hours,2,0,6,12,12,12,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+714,Portuguese,Female,18,2-5 hours,2,0,15,12,9,10,D (10-11),Secondary,5th-9th grade,Yes,No,PASS,PASS,0.83,Low risk,Training,Yes
+715,Portuguese,Male,18,Under 2 hours,1,0,6,11,12,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+716,Portuguese,Female,18,2-5 hours,2,1,2,14,12,13,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,0.975,Low risk,Training,Yes
+717,Portuguese,Female,17,5-10 hours,3,0,8,13,15,15,B (14-15),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+718,Portuguese,Female,19,2-5 hours,2,1,0,9,8,10,D (10-11),Secondary,5th-9th grade,Yes,No,PASS,PASS,0.8,Low risk,Training,Yes
+719,Portuguese,Male,18,Under 2 hours,1,0,0,10,10,10,D (10-11),Higher education,Secondary,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+720,Portuguese,Male,18,Under 2 hours,1,0,10,10,10,11,D (10-11),Primary (4th grade),5th-9th grade,Yes,No,PASS,PASS,0.935,Low risk,Training,Yes
+721,Portuguese,Male,17,Under 2 hours,1,0,22,11,11,10,D (10-11),Higher education,Primary (4th grade),Yes,Yes,PASS,PASS,0.955,Low risk,Training,Yes
+722,Portuguese,Male,17,Under 2 hours,1,0,18,13,13,13,C (12-13),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+723,Portuguese,Female,18,Over 10 hours,4,0,2,17,17,18,A (16-20),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+724,Portuguese,Female,18,2-5 hours,2,0,0,12,13,13,C (12-13),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+725,Portuguese,Female,17,2-5 hours,2,0,12,12,12,14,B (14-15),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+726,Portuguese,Female,18,2-5 hours,2,0,10,12,13,14,B (14-15),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+727,Portuguese,Male,17,2-5 hours,2,0,0,12,12,12,C (12-13),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+728,Portuguese,Female,18,5-10 hours,3,0,0,18,18,18,A (16-20),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+729,Portuguese,Female,17,5-10 hours,3,0,0,13,13,14,B (14-15),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+730,Portuguese,Male,18,5-10 hours,3,0,0,14,15,15,B (14-15),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+731,Portuguese,Male,18,2-5 hours,2,0,0,17,17,17,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+732,Portuguese,Male,18,2-5 hours,2,0,2,15,16,16,A (16-20),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+733,Portuguese,Female,17,5-10 hours,3,0,0,17,18,18,A (16-20),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+734,Portuguese,Female,17,Over 10 hours,4,0,0,18,19,19,A (16-20),Secondary,Primary (4th grade),No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+735,Portuguese,Male,18,5-10 hours,3,0,0,14,15,15,B (14-15),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+736,Portuguese,Male,17,Under 2 hours,1,0,0,14,15,15,B (14-15),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+737,Portuguese,Female,19,2-5 hours,2,0,2,14,13,13,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+738,Portuguese,Female,18,2-5 hours,2,0,0,13,14,14,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+739,Portuguese,Female,18,Over 10 hours,4,0,0,16,17,17,A (16-20),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+740,Portuguese,Male,18,Under 2 hours,1,0,0,18,18,17,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+741,Portuguese,Female,18,2-5 hours,2,0,0,14,15,15,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+742,Portuguese,Male,17,Under 2 hours,1,0,0,12,13,13,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+743,Portuguese,Female,17,5-10 hours,3,0,0,7,7,8,F (0-9),Higher education,Higher education,Yes,Yes,FAIL,FAIL,0.22,High risk,Test (unseen),Yes
+744,Portuguese,Female,17,5-10 hours,3,0,0,16,16,16,A (16-20),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+745,Portuguese,Female,17,Over 10 hours,4,0,0,18,18,18,A (16-20),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+746,Portuguese,Male,19,5-10 hours,3,1,0,9,10,11,D (10-11),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.94,Low risk,Training,Yes
+747,Portuguese,Male,20,Under 2 hours,1,2,0,14,15,15,B (14-15),Secondary,5th-9th grade,No,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+748,Portuguese,Male,19,2-5 hours,2,0,0,10,10,11,D (10-11),Secondary,Secondary,No,Yes,PASS,PASS,0.925,Low risk,Test (unseen),Yes
+749,Portuguese,Female,18,2-5 hours,2,0,2,10,10,11,D (10-11),Primary (4th grade),Higher education,No,Yes,PASS,PASS,0.955,Low risk,Training,Yes
+750,Portuguese,Female,18,2-5 hours,2,0,2,12,12,15,B (14-15),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+751,Portuguese,Female,17,2-5 hours,2,0,2,11,12,14,B (14-15),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+752,Portuguese,Female,17,Under 2 hours,1,0,2,15,16,17,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+753,Portuguese,Female,18,5-10 hours,3,0,2,14,15,17,A (16-20),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+754,Portuguese,Female,18,Under 2 hours,1,0,8,12,12,15,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+755,Portuguese,Female,17,5-10 hours,3,0,2,15,15,17,A (16-20),Secondary,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+756,Portuguese,Female,18,2-5 hours,2,0,8,11,12,14,B (14-15),Secondary,Secondary,Yes,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+757,Portuguese,Male,19,2-5 hours,2,0,9,11,10,10,D (10-11),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+758,Portuguese,Female,18,2-5 hours,2,0,0,12,11,13,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+759,Portuguese,Female,18,Under 2 hours,1,0,4,11,12,14,B (14-15),Secondary,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+760,Portuguese,Female,17,Under 2 hours,1,0,2,14,15,17,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+761,Portuguese,Female,17,2-5 hours,2,0,14,15,14,17,A (16-20),Higher education,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+762,Portuguese,Female,17,2-5 hours,2,0,0,12,12,13,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+763,Portuguese,Female,17,2-5 hours,2,0,2,11,12,14,B (14-15),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+764,Portuguese,Male,18,Under 2 hours,1,0,2,8,9,11,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,0.82,Low risk,Training,Yes
+765,Portuguese,Female,19,5-10 hours,3,0,12,10,10,11,D (10-11),Primary (4th grade),Primary (4th grade),No,No,PASS,PASS,0.895,Low risk,Training,Yes
+766,Portuguese,Female,19,2-5 hours,2,2,2,8,8,9,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.055,High risk,Training,Yes
+767,Portuguese,Female,18,Under 2 hours,1,0,2,10,10,10,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.96,Low risk,Training,Yes
+768,Portuguese,Female,17,2-5 hours,2,0,4,14,13,13,C (12-13),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+769,Portuguese,Female,17,5-10 hours,3,0,0,11,11,10,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+770,Portuguese,Female,17,5-10 hours,3,0,0,17,18,17,A (16-20),Secondary,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+771,Portuguese,Female,17,5-10 hours,3,0,0,14,14,15,B (14-15),None,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+772,Portuguese,Female,18,5-10 hours,3,0,0,14,14,14,B (14-15),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+773,Portuguese,Male,18,5-10 hours,3,0,0,13,14,13,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+774,Portuguese,Male,17,Under 2 hours,1,0,0,17,18,17,A (16-20),Secondary,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+775,Portuguese,Male,17,Under 2 hours,1,0,2,11,10,10,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+776,Portuguese,Female,17,5-10 hours,3,0,0,13,12,13,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+777,Portuguese,Female,17,5-10 hours,3,0,4,15,14,15,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+778,Portuguese,Female,17,Under 2 hours,1,0,2,11,12,11,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+779,Portuguese,Male,18,Over 10 hours,4,0,0,11,11,12,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+780,Portuguese,Male,19,Under 2 hours,1,0,0,11,10,10,D (10-11),Secondary,5th-9th grade,No,Yes,PASS,PASS,0.975,Low risk,Training,Yes
+781,Portuguese,Female,18,2-5 hours,2,0,2,10,9,10,D (10-11),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,0.94,Low risk,Training,Yes
+782,Portuguese,Female,17,5-10 hours,3,0,0,15,15,15,B (14-15),5th-9th grade,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+783,Portuguese,Male,18,Under 2 hours,1,0,6,15,14,15,B (14-15),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+784,Portuguese,Female,18,2-5 hours,2,0,8,10,11,12,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+785,Portuguese,Female,18,2-5 hours,2,0,0,10,9,12,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.95,Low risk,Training,Yes
+786,Portuguese,Female,18,Over 10 hours,4,0,6,14,13,14,B (14-15),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,0.985,Low risk,Test (unseen),Yes
+787,Portuguese,Female,17,5-10 hours,3,0,8,11,13,14,B (14-15),Secondary,Higher education,Yes,Yes,PASS,PASS,0.99,Low risk,Test (unseen),Yes
+788,Portuguese,Female,17,2-5 hours,2,0,0,12,13,15,B (14-15),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+789,Portuguese,Female,18,Over 10 hours,4,0,4,14,14,15,B (14-15),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+790,Portuguese,Female,17,2-5 hours,2,0,0,14,14,16,A (16-20),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+791,Portuguese,Male,18,2-5 hours,2,0,0,12,12,13,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+792,Portuguese,Male,18,2-5 hours,2,0,6,16,16,17,A (16-20),Secondary,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+793,Portuguese,Female,17,2-5 hours,2,0,18,10,12,14,B (14-15),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+794,Portuguese,Female,18,5-10 hours,3,0,0,11,12,14,B (14-15),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+795,Portuguese,Female,18,5-10 hours,3,0,4,14,16,17,A (16-20),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+796,Portuguese,Male,18,5-10 hours,3,0,4,15,14,17,A (16-20),Higher education,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+797,Portuguese,Male,18,5-10 hours,3,0,0,14,13,14,B (14-15),Higher education,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+798,Portuguese,Female,17,5-10 hours,3,0,0,11,12,13,C (12-13),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+799,Portuguese,Female,17,2-5 hours,2,0,10,12,15,15,B (14-15),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+800,Portuguese,Female,17,2-5 hours,2,0,4,12,16,16,A (16-20),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+801,Portuguese,Female,19,Under 2 hours,1,1,16,10,11,11,D (10-11),5th-9th grade,Secondary,Yes,No,PASS,PASS,0.85,Low risk,Test (unseen),Yes
+802,Portuguese,Female,17,Under 2 hours,1,1,6,10,13,13,C (12-13),Secondary,Primary (4th grade),Yes,Yes,PASS,PASS,0.95,Low risk,Test (unseen),Yes
+803,Portuguese,Female,21,5-10 hours,3,2,0,9,12,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,0.84,Low risk,Test (unseen),Yes
+804,Portuguese,Male,18,2-5 hours,2,0,11,9,11,12,C (12-13),5th-9th grade,5th-9th grade,Yes,No,PASS,PASS,0.975,Low risk,Training,Yes
+805,Portuguese,Male,18,2-5 hours,2,0,9,13,14,15,B (14-15),Secondary,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+806,Portuguese,Female,17,2-5 hours,2,0,0,13,17,17,A (16-20),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+807,Portuguese,Male,17,5-10 hours,3,0,2,12,15,15,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+808,Portuguese,Female,18,2-5 hours,2,0,0,14,17,17,A (16-20),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+809,Portuguese,Male,21,2-5 hours,2,2,21,9,10,10,D (10-11),Primary (4th grade),Primary (4th grade),Yes,No,PASS,PASS,0.94,Low risk,Training,Yes
+810,Portuguese,Female,20,5-10 hours,3,0,8,11,15,15,B (14-15),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+811,Portuguese,Female,19,Under 2 hours,1,1,5,9,10,11,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,0.89,Low risk,Training,Yes
+812,Portuguese,Male,17,2-5 hours,2,0,10,16,18,18,A (16-20),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+813,Portuguese,Female,18,5-10 hours,3,0,5,14,17,17,A (16-20),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+814,Portuguese,Male,18,Under 2 hours,1,0,13,13,14,14,B (14-15),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,0.975,Low risk,Test (unseen),Yes
+815,Portuguese,Male,19,Under 2 hours,1,0,10,7,11,11,D (10-11),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.845,Low risk,Training,Yes
+816,Portuguese,Female,18,2-5 hours,2,0,10,14,17,17,A (16-20),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+817,Portuguese,Female,20,Under 2 hours,1,1,5,8,10,10,D (10-11),Primary (4th grade),None,Yes,Yes,PASS,PASS,0.885,Low risk,Training,Yes
+818,Portuguese,Female,18,2-5 hours,2,0,4,10,13,13,C (12-13),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+819,Portuguese,Female,16,Under 2 hours,1,0,11,10,11,11,D (10-11),Primary (4th grade),Secondary,Yes,No,PASS,PASS,0.95,Low risk,Training,Yes
+820,Portuguese,Female,16,2-5 hours,2,0,0,12,12,12,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+821,Portuguese,Female,15,Under 2 hours,1,1,6,10,10,10,D (10-11),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,0.87,Low risk,Test (unseen),Yes
+822,Portuguese,Female,15,Under 2 hours,1,0,4,10,10,11,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+823,Portuguese,Female,16,2-5 hours,2,0,0,16,17,17,A (16-20),5th-9th grade,Secondary,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+824,Portuguese,Female,15,Under 2 hours,1,0,0,6,8,9,F (0-9),5th-9th grade,Primary (4th grade),No,No,FAIL,FAIL,0.05,High risk,Training,Yes
+825,Portuguese,Male,16,2-5 hours,2,0,5,10,11,11,D (10-11),Higher education,Higher education,No,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+826,Portuguese,Male,16,5-10 hours,3,0,0,10,11,11,D (10-11),Primary (4th grade),5th-9th grade,Yes,Yes,PASS,PASS,0.95,Low risk,Test (unseen),Yes
+827,Portuguese,Female,17,2-5 hours,2,1,0,10,10,10,D (10-11),Secondary,5th-9th grade,No,Yes,PASS,PASS,0.955,Low risk,Training,Yes
+828,Portuguese,Female,17,Under 2 hours,1,1,0,6,6,7,F (0-9),Primary (4th grade),Primary (4th grade),Yes,No,FAIL,FAIL,0.02,High risk,Training,Yes
+829,Portuguese,Female,15,Under 2 hours,1,0,0,13,14,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+830,Portuguese,Female,16,Over 10 hours,4,0,4,10,9,11,D (10-11),5th-9th grade,5th-9th grade,No,No,PASS,PASS,0.89,Low risk,Training,Yes
+831,Portuguese,Female,15,2-5 hours,2,0,0,10,10,10,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.975,Low risk,Training,Yes
+832,Portuguese,Female,15,Under 2 hours,1,1,4,6,7,8,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.035,High risk,Training,Yes
+833,Portuguese,Female,16,Under 2 hours,1,0,0,12,11,12,C (12-13),None,5th-9th grade,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+834,Portuguese,Female,17,Under 2 hours,1,0,2,10,11,12,C (12-13),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+835,Portuguese,Female,15,Under 2 hours,1,0,0,14,16,16,A (16-20),Secondary,Secondary,Yes,Yes,PASS,PASS,0.985,Low risk,Test (unseen),Yes
+836,Portuguese,Male,16,2-5 hours,2,0,0,7,0,0,F (0-9),Primary (4th grade),Primary (4th grade),No,Yes,FAIL,FAIL,0.04,High risk,Training,Yes
+837,Portuguese,Male,17,2-5 hours,2,0,4,8,9,9,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.265,High risk,Training,Yes
+838,Portuguese,Male,15,2-5 hours,2,0,0,12,13,14,B (14-15),Higher education,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+839,Portuguese,Male,15,2-5 hours,2,0,7,7,9,8,F (0-9),Higher education,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.16,High risk,Training,Yes
+840,Portuguese,Male,16,2-5 hours,2,0,4,9,10,11,D (10-11),Secondary,Higher education,No,Yes,PASS,PASS,0.955,Low risk,Training,Yes
+841,Portuguese,Male,15,2-5 hours,2,0,8,7,9,9,F (0-9),Primary (4th grade),Primary (4th grade),No,Yes,FAIL,FAIL,0.115,High risk,Training,Yes
+842,Portuguese,Male,15,2-5 hours,2,0,0,11,11,11,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+843,Portuguese,Male,17,Under 2 hours,1,0,8,8,10,9,F (0-9),5th-9th grade,Primary (4th grade),No,No,FAIL,PASS,0.78,Medium risk,Test (unseen),No
+844,Portuguese,Female,16,5-10 hours,3,0,6,16,16,17,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+845,Portuguese,Female,15,Under 2 hours,1,0,3,11,13,13,C (12-13),Primary (4th grade),5th-9th grade,No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+846,Portuguese,Female,16,2-5 hours,2,0,2,15,15,15,B (14-15),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+847,Portuguese,Male,16,2-5 hours,2,0,0,10,11,11,D (10-11),Primary (4th grade),5th-9th grade,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+848,Portuguese,Female,16,2-5 hours,2,0,4,9,10,11,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.97,Low risk,Training,Yes
+849,Portuguese,Female,16,5-10 hours,3,1,0,10,8,8,F (0-9),Primary (4th grade),5th-9th grade,No,Yes,FAIL,FAIL,0.115,High risk,Training,Yes
+850,Portuguese,Female,16,5-10 hours,3,1,3,9,8,8,F (0-9),Primary (4th grade),5th-9th grade,No,Yes,FAIL,FAIL,0.105,High risk,Training,Yes
+851,Portuguese,Female,15,2-5 hours,2,0,0,9,10,9,F (0-9),5th-9th grade,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.375,High risk,Training,Yes
+852,Portuguese,Female,16,2-5 hours,2,0,0,13,14,15,B (14-15),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+853,Portuguese,Male,17,Under 2 hours,1,0,4,10,11,11,D (10-11),Primary (4th grade),5th-9th grade,Yes,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+854,Portuguese,Female,16,Over 10 hours,4,0,0,13,10,13,C (12-13),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.975,Low risk,Test (unseen),Yes
+855,Portuguese,Female,16,5-10 hours,3,0,2,10,9,10,D (10-11),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,0.935,Low risk,Training,Yes
+856,Portuguese,Female,15,2-5 hours,2,0,1,11,10,11,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+857,Portuguese,Female,16,Under 2 hours,1,0,0,13,12,14,B (14-15),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+858,Portuguese,Female,15,2-5 hours,2,0,0,13,14,14,B (14-15),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+859,Portuguese,Female,15,5-10 hours,3,0,2,14,11,12,C (12-13),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,0.99,Low risk,Test (unseen),Yes
+860,Portuguese,Male,16,Under 2 hours,1,0,6,11,11,11,D (10-11),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+861,Portuguese,Female,18,2-5 hours,2,1,9,9,8,8,F (0-9),Primary (4th grade),5th-9th grade,Yes,Yes,FAIL,FAIL,0.16,High risk,Training,Yes
+862,Portuguese,Male,15,Under 2 hours,1,0,0,10,9,11,D (10-11),Secondary,Primary (4th grade),No,Yes,PASS,PASS,0.775,Medium risk,Test (unseen),Yes
+863,Portuguese,Female,16,2-5 hours,2,0,1,14,13,14,B (14-15),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+864,Portuguese,Male,15,Under 2 hours,1,0,1,13,12,13,C (12-13),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+865,Portuguese,Male,16,2-5 hours,2,0,0,13,12,13,C (12-13),Higher education,Higher education,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+866,Portuguese,Female,15,2-5 hours,2,0,4,13,12,12,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+867,Portuguese,Female,16,2-5 hours,2,1,2,12,11,12,C (12-13),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,0.96,Low risk,Training,Yes
+868,Portuguese,Female,16,Under 2 hours,1,0,0,14,14,16,A (16-20),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+869,Portuguese,Male,16,Under 2 hours,1,0,4,10,8,10,D (10-11),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.765,Medium risk,Training,Yes
+870,Portuguese,Male,15,Under 2 hours,1,0,2,10,11,11,D (10-11),Primary (4th grade),Secondary,Yes,Yes,PASS,PASS,0.985,Low risk,Test (unseen),Yes
+871,Portuguese,Female,15,5-10 hours,3,0,0,12,13,14,B (14-15),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+872,Portuguese,Female,16,Under 2 hours,1,0,2,10,8,8,F (0-9),5th-9th grade,Primary (4th grade),Yes,Yes,FAIL,PASS,0.65,Medium risk,Test (unseen),No
+873,Portuguese,Male,15,Under 2 hours,1,0,11,12,10,11,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+874,Portuguese,Female,16,2-5 hours,2,3,0,7,7,8,F (0-9),Primary (4th grade),Primary (4th grade),No,Yes,FAIL,FAIL,0.065,High risk,Training,Yes
+875,Portuguese,Female,17,Under 2 hours,1,0,4,9,9,10,D (10-11),5th-9th grade,5th-9th grade,No,No,PASS,PASS,0.865,Low risk,Training,Yes
+876,Portuguese,Female,19,Under 2 hours,1,1,0,9,9,10,D (10-11),5th-9th grade,Secondary,Yes,No,PASS,FAIL,0.445,High risk,Test (unseen),No
+877,Portuguese,Female,17,Under 2 hours,1,0,2,9,10,11,D (10-11),5th-9th grade,Primary (4th grade),No,No,PASS,PASS,0.97,Low risk,Training,Yes
+878,Portuguese,Female,15,Under 2 hours,1,0,0,9,10,9,F (0-9),Primary (4th grade),Primary (4th grade),No,No,FAIL,FAIL,0.285,High risk,Training,Yes
+879,Portuguese,Female,16,2-5 hours,2,0,1,9,10,11,D (10-11),5th-9th grade,5th-9th grade,Yes,No,PASS,PASS,0.925,Low risk,Training,Yes
+880,Portuguese,Female,16,Under 2 hours,1,0,6,7,7,8,F (0-9),5th-9th grade,5th-9th grade,No,No,FAIL,FAIL,0.055,High risk,Training,Yes
+881,Portuguese,Female,17,2-5 hours,2,0,0,11,10,11,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+882,Portuguese,Female,16,Under 2 hours,1,1,1,9,10,10,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.955,Low risk,Training,Yes
+883,Portuguese,Female,18,5-10 hours,3,2,6,7,9,10,D (10-11),Secondary,5th-9th grade,No,No,PASS,PASS,0.695,Medium risk,Training,Yes
+884,Portuguese,Female,19,5-10 hours,3,1,6,7,9,9,F (0-9),Primary (4th grade),Primary (4th grade),No,No,FAIL,FAIL,0.2,High risk,Training,Yes
+885,Portuguese,Male,18,Under 2 hours,1,1,0,8,9,10,D (10-11),Primary (4th grade),Primary (4th grade),Yes,No,PASS,FAIL,0.215,High risk,Test (unseen),No
+886,Portuguese,Female,18,Under 2 hours,1,1,4,9,11,10,D (10-11),Primary (4th grade),Primary (4th grade),Yes,No,PASS,PASS,0.92,Low risk,Training,Yes
+887,Portuguese,Female,19,2-5 hours,2,1,12,7,8,9,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.16,High risk,Test (unseen),Yes
+888,Portuguese,Female,16,2-5 hours,2,0,2,8,10,10,D (10-11),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,0.955,Low risk,Training,Yes
+889,Portuguese,Female,17,Under 2 hours,1,0,5,9,9,10,D (10-11),None,Primary (4th grade),No,Yes,PASS,PASS,0.91,Low risk,Training,Yes
+890,Portuguese,Female,16,2-5 hours,2,0,0,8,9,9,F (0-9),Primary (4th grade),5th-9th grade,Yes,No,FAIL,FAIL,0.225,High risk,Training,Yes
+891,Portuguese,Female,16,Under 2 hours,1,0,0,14,13,13,C (12-13),Secondary,Secondary,Yes,No,PASS,PASS,0.96,Low risk,Training,Yes
+892,Portuguese,Female,16,Under 2 hours,1,0,2,14,14,14,B (14-15),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+893,Portuguese,Male,17,Over 10 hours,4,1,0,10,11,10,D (10-11),Secondary,Secondary,No,Yes,PASS,PASS,0.88,Low risk,Training,Yes
+894,Portuguese,Female,16,2-5 hours,2,0,0,14,13,14,B (14-15),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+895,Portuguese,Female,16,Under 2 hours,1,0,0,17,16,16,A (16-20),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+896,Portuguese,Male,17,Under 2 hours,1,1,12,6,7,7,F (0-9),Primary (4th grade),5th-9th grade,Yes,No,FAIL,FAIL,0.035,High risk,Training,Yes
+897,Portuguese,Male,16,Under 2 hours,1,0,8,14,12,13,C (12-13),Higher education,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+898,Portuguese,Male,17,Over 10 hours,4,1,2,10,8,9,F (0-9),5th-9th grade,5th-9th grade,No,Yes,FAIL,FAIL,0.11,High risk,Training,Yes
+899,Portuguese,Female,16,Over 10 hours,4,0,0,14,14,14,B (14-15),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+900,Portuguese,Female,19,5-10 hours,3,0,0,12,13,13,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+901,Portuguese,Female,17,Under 2 hours,1,0,0,11,11,11,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+902,Portuguese,Female,20,2-5 hours,2,1,8,11,9,10,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,0.925,Low risk,Training,Yes
+903,Portuguese,Female,17,5-10 hours,3,0,0,11,11,10,D (10-11),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+904,Portuguese,Male,17,Under 2 hours,1,1,0,10,9,9,F (0-9),5th-9th grade,5th-9th grade,Yes,Yes,FAIL,FAIL,0.225,High risk,Training,Yes
+905,Portuguese,Female,16,2-5 hours,2,0,0,16,17,18,A (16-20),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+906,Portuguese,Female,17,2-5 hours,2,0,0,15,17,17,A (16-20),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+907,Portuguese,Female,17,2-5 hours,2,0,1,11,9,10,D (10-11),Primary (4th grade),None,Yes,Yes,PASS,PASS,0.915,Low risk,Training,Yes
+908,Portuguese,Female,18,2-5 hours,2,1,9,7,7,7,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.045,High risk,Training,Yes
+909,Portuguese,Female,16,Under 2 hours,1,0,0,8,6,8,F (0-9),Secondary,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.105,High risk,Training,Yes
+910,Portuguese,Female,16,Under 2 hours,1,0,2,7,6,7,F (0-9),Secondary,5th-9th grade,Yes,Yes,FAIL,FAIL,0.045,High risk,Training,Yes
+911,Portuguese,Female,18,2-5 hours,2,0,8,9,8,10,D (10-11),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,0.805,Low risk,Training,Yes
+912,Portuguese,Female,16,2-5 hours,2,0,0,14,16,16,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+913,Portuguese,Female,16,Under 2 hours,1,0,0,14,14,15,B (14-15),Primary (4th grade),5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+914,Portuguese,Female,18,2-5 hours,2,1,8,8,5,8,F (0-9),5th-9th grade,Higher education,Yes,Yes,FAIL,FAIL,0.21,High risk,Test (unseen),Yes
+915,Portuguese,Male,16,2-5 hours,2,0,0,8,7,0,F (0-9),5th-9th grade,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.24,High risk,Test (unseen),Yes
+916,Portuguese,Female,16,2-5 hours,2,0,6,6,8,8,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.145,High risk,Test (unseen),Yes
+917,Portuguese,Female,16,2-5 hours,2,0,0,8,10,10,D (10-11),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,0.87,Low risk,Training,Yes
+918,Portuguese,Female,16,2-5 hours,2,0,4,8,8,8,F (0-9),Higher education,Higher education,Yes,Yes,FAIL,FAIL,0.37,High risk,Test (unseen),Yes
+919,Portuguese,Male,18,Over 10 hours,4,0,2,5,6,6,F (0-9),Higher education,Higher education,Yes,No,FAIL,FAIL,0.295,High risk,Test (unseen),Yes
+920,Portuguese,Female,16,2-5 hours,2,0,2,7,9,8,F (0-9),Secondary,Higher education,No,Yes,FAIL,FAIL,0.205,High risk,Training,Yes
+921,Portuguese,Male,17,5-10 hours,3,0,0,15,14,16,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+922,Portuguese,Female,17,Under 2 hours,1,0,1,13,14,14,B (14-15),Higher education,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+923,Portuguese,Male,16,5-10 hours,3,0,0,10,9,10,D (10-11),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,0.935,Low risk,Training,Yes
+924,Portuguese,Female,17,Under 2 hours,1,0,5,9,9,9,F (0-9),5th-9th grade,5th-9th grade,Yes,Yes,FAIL,FAIL,0.3,High risk,Training,Yes
+925,Portuguese,Female,16,Under 2 hours,1,0,1,11,11,11,D (10-11),Higher education,Higher education,No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+926,Portuguese,Male,17,Under 2 hours,1,0,8,7,10,9,F (0-9),Secondary,Secondary,Yes,Yes,FAIL,FAIL,0.295,High risk,Training,Yes
+927,Portuguese,Male,17,2-5 hours,2,0,0,10,10,10,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.97,Low risk,Training,Yes
+928,Portuguese,Male,16,2-5 hours,2,0,2,9,7,8,F (0-9),5th-9th grade,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.145,High risk,Training,Yes
+929,Portuguese,Female,16,2-5 hours,2,0,0,14,15,16,A (16-20),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+930,Portuguese,Male,16,Under 2 hours,1,0,0,11,12,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+931,Portuguese,Male,15,2-5 hours,2,0,11,9,11,10,D (10-11),Primary (4th grade),5th-9th grade,No,Yes,PASS,PASS,0.92,Low risk,Training,Yes
+932,Portuguese,Male,15,Over 10 hours,4,0,8,13,14,14,B (14-15),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+933,Portuguese,Male,15,Under 2 hours,1,0,11,12,13,12,C (12-13),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+934,Portuguese,Female,16,5-10 hours,3,0,2,11,11,11,D (10-11),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+935,Portuguese,Female,16,2-5 hours,2,0,8,9,10,10,D (10-11),Higher education,Primary (4th grade),Yes,Yes,PASS,PASS,0.94,Low risk,Training,Yes
+936,Portuguese,Female,17,Under 2 hours,1,0,5,9,11,11,D (10-11),Secondary,5th-9th grade,No,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+937,Portuguese,Female,17,2-5 hours,2,0,0,11,9,11,D (10-11),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,0.935,Low risk,Training,Yes
+938,Portuguese,Female,16,5-10 hours,3,0,1,10,11,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,0.98,Low risk,Training,Yes
+939,Portuguese,Male,17,Under 2 hours,1,3,2,9,9,8,F (0-9),Higher education,Higher education,Yes,Yes,FAIL,FAIL,0.175,High risk,Training,Yes
+940,Portuguese,Male,17,Under 2 hours,1,0,2,12,11,12,C (12-13),Primary (4th grade),Secondary,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+941,Portuguese,Male,17,2-5 hours,2,1,8,8,9,8,F (0-9),Secondary,Higher education,Yes,Yes,FAIL,FAIL,0.11,High risk,Training,Yes
+942,Portuguese,Female,17,2-5 hours,2,0,0,13,15,16,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+943,Portuguese,Male,16,Under 2 hours,1,0,0,10,11,11,D (10-11),Higher education,Primary (4th grade),Yes,Yes,PASS,PASS,0.985,Low risk,Training,Yes
+944,Portuguese,Female,17,2-5 hours,2,0,2,11,10,11,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.965,Low risk,Training,Yes
+945,Portuguese,Female,17,2-5 hours,2,0,0,17,18,18,A (16-20),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+946,Portuguese,Male,16,2-5 hours,2,0,0,12,13,13,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+947,Portuguese,Male,17,2-5 hours,2,0,0,13,14,13,C (12-13),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+948,Portuguese,Male,19,2-5 hours,2,2,2,9,9,10,D (10-11),Primary (4th grade),Primary (4th grade),Yes,No,PASS,PASS,0.77,Medium risk,Training,Yes
+949,Portuguese,Male,17,Under 2 hours,1,0,4,11,11,12,C (12-13),Primary (4th grade),None,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+950,Portuguese,Female,17,Under 2 hours,1,0,3,10,11,10,D (10-11),Primary (4th grade),Primary (4th grade),Yes,No,PASS,PASS,0.885,Low risk,Test (unseen),Yes
+951,Portuguese,Female,16,5-10 hours,3,0,5,13,14,13,C (12-13),Primary (4th grade),5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+952,Portuguese,Male,16,Under 2 hours,1,0,4,9,10,11,D (10-11),Primary (4th grade),5th-9th grade,No,Yes,PASS,PASS,0.965,Low risk,Training,Yes
+953,Portuguese,Female,17,2-5 hours,2,3,2,7,9,10,D (10-11),Secondary,Primary (4th grade),Yes,Yes,PASS,FAIL,0.17,High risk,Test (unseen),No
+954,Portuguese,Male,17,Under 2 hours,1,0,0,8,13,10,D (10-11),5th-9th grade,5th-9th grade,No,No,PASS,PASS,0.865,Low risk,Training,Yes
+955,Portuguese,Male,18,Under 2 hours,1,1,0,12,12,13,C (12-13),Primary (4th grade),None,No,Yes,PASS,PASS,0.925,Low risk,Test (unseen),Yes
+956,Portuguese,Male,17,Under 2 hours,1,0,0,10,9,10,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.86,Low risk,Training,Yes
+957,Portuguese,Male,18,2-5 hours,2,0,6,10,9,10,D (10-11),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,0.96,Low risk,Training,Yes
+958,Portuguese,Female,16,2-5 hours,2,0,0,11,13,12,C (12-13),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+959,Portuguese,Male,17,Under 2 hours,1,1,0,7,0,0,F (0-9),5th-9th grade,5th-9th grade,No,Yes,FAIL,FAIL,0.045,High risk,Training,Yes
+960,Portuguese,Male,16,Under 2 hours,1,0,2,11,9,10,D (10-11),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,0.895,Low risk,Training,Yes
+961,Portuguese,Male,16,Under 2 hours,1,0,0,10,10,9,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.365,High risk,Training,Yes
+962,Portuguese,Male,18,Under 2 hours,1,1,2,9,7,9,F (0-9),Primary (4th grade),Primary (4th grade),Yes,No,FAIL,FAIL,0.115,High risk,Training,Yes
+963,Portuguese,Male,18,Under 2 hours,1,1,0,4,0,0,F (0-9),Secondary,5th-9th grade,Yes,No,FAIL,FAIL,0.11,High risk,Test (unseen),Yes
+964,Portuguese,Male,19,Under 2 hours,1,3,4,6,11,9,F (0-9),Secondary,5th-9th grade,No,Yes,FAIL,PASS,0.715,Medium risk,Test (unseen),No
+965,Portuguese,Male,18,2-5 hours,2,2,9,4,8,8,F (0-9),Secondary,Secondary,Yes,No,FAIL,FAIL,0.07,High risk,Training,Yes
+966,Portuguese,Male,16,Under 2 hours,1,0,6,7,8,8,F (0-9),5th-9th grade,5th-9th grade,Yes,Yes,FAIL,FAIL,0.09,High risk,Training,Yes
+967,Portuguese,Male,19,Under 2 hours,1,3,4,8,9,9,F (0-9),5th-9th grade,Primary (4th grade),Yes,No,FAIL,FAIL,0.095,High risk,Training,Yes
+968,Portuguese,Female,16,2-5 hours,2,2,8,5,5,7,F (0-9),Secondary,5th-9th grade,No,Yes,FAIL,FAIL,0.035,High risk,Training,Yes
+969,Portuguese,Female,17,Under 2 hours,1,0,9,7,9,10,D (10-11),Primary (4th grade),Primary (4th grade),No,Yes,PASS,FAIL,0.37,High risk,Test (unseen),No
+970,Portuguese,Male,20,Under 2 hours,1,1,12,8,11,10,D (10-11),Primary (4th grade),Primary (4th grade),Yes,No,PASS,PASS,0.895,Low risk,Training,Yes
+971,Portuguese,Female,18,Under 2 hours,1,0,8,10,11,10,D (10-11),Higher education,Secondary,Yes,Yes,PASS,PASS,0.98,Low risk,Test (unseen),Yes
+972,Portuguese,Male,18,Under 2 hours,1,0,8,9,10,11,D (10-11),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,0.925,Low risk,Training,Yes
+973,Portuguese,Male,19,2-5 hours,2,1,8,10,9,11,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.865,Low risk,Training,Yes
+974,Portuguese,Male,17,2-5 hours,2,1,4,8,9,10,D (10-11),Secondary,Secondary,Yes,Yes,PASS,PASS,0.675,Medium risk,Training,Yes
+975,Portuguese,Male,18,Under 2 hours,1,0,0,9,10,9,F (0-9),Primary (4th grade),Secondary,Yes,No,FAIL,FAIL,0.37,High risk,Training,Yes
+976,Portuguese,Male,19,Under 2 hours,1,1,4,8,9,10,D (10-11),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,FAIL,0.27,High risk,Test (unseen),No
+977,Portuguese,Female,18,2-5 hours,2,2,2,6,8,8,F (0-9),Primary (4th grade),5th-9th grade,No,Yes,FAIL,FAIL,0.03,High risk,Training,Yes
+978,Portuguese,Female,19,Under 2 hours,1,0,0,6,8,7,F (0-9),Primary (4th grade),Primary (4th grade),No,No,FAIL,FAIL,0.05,High risk,Training,Yes
+979,Portuguese,Female,18,Under 2 hours,1,1,0,8,6,0,F (0-9),5th-9th grade,5th-9th grade,Yes,No,FAIL,FAIL,0.14,High risk,Test (unseen),Yes
+980,Portuguese,Female,17,Under 2 hours,1,0,0,10,11,11,D (10-11),None,None,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+981,Portuguese,Female,17,5-10 hours,3,0,5,8,7,8,F (0-9),Secondary,Primary (4th grade),No,No,FAIL,FAIL,0.125,High risk,Training,Yes
+982,Portuguese,Female,17,2-5 hours,2,0,0,8,8,0,F (0-9),Higher education,5th-9th grade,Yes,Yes,FAIL,FAIL,0.13,High risk,Training,Yes
+983,Portuguese,Female,18,2-5 hours,2,1,3,7,6,8,F (0-9),5th-9th grade,5th-9th grade,Yes,Yes,FAIL,FAIL,0.06,High risk,Training,Yes
+984,Portuguese,Female,17,Under 2 hours,1,0,0,8,10,9,F (0-9),Higher education,Primary (4th grade),No,Yes,FAIL,PASS,0.775,Medium risk,Test (unseen),No
+985,Portuguese,Female,17,Under 2 hours,1,0,0,7,10,10,D (10-11),Primary (4th grade),5th-9th grade,Yes,Yes,PASS,PASS,0.845,Low risk,Training,Yes
+986,Portuguese,Female,18,2-5 hours,2,2,3,7,8,7,F (0-9),Primary (4th grade),Primary (4th grade),No,Yes,FAIL,FAIL,0.125,High risk,Test (unseen),Yes
+987,Portuguese,Female,18,2-5 hours,2,0,2,12,13,14,B (14-15),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+988,Portuguese,Female,17,Under 2 hours,1,0,0,11,12,13,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+989,Portuguese,Female,18,2-5 hours,2,0,0,12,13,14,B (14-15),Primary (4th grade),5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+990,Portuguese,Female,18,2-5 hours,2,0,0,18,18,18,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+991,Portuguese,Male,18,Under 2 hours,1,0,3,17,17,17,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+992,Portuguese,Female,17,2-5 hours,2,0,0,17,18,18,A (16-20),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+993,Portuguese,Female,18,2-5 hours,2,1,0,9,0,0,F (0-9),5th-9th grade,5th-9th grade,No,Yes,FAIL,FAIL,0.105,High risk,Training,Yes
+994,Portuguese,Male,18,Under 2 hours,1,0,8,10,11,11,D (10-11),Primary (4th grade),5th-9th grade,No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+995,Portuguese,Male,18,Under 2 hours,1,0,5,12,13,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+996,Portuguese,Male,17,Under 2 hours,1,0,4,12,13,14,B (14-15),Primary (4th grade),Primary (4th grade),No,No,PASS,PASS,0.88,Low risk,Test (unseen),Yes
+997,Portuguese,Female,18,2-5 hours,2,0,4,8,8,10,D (10-11),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.77,Medium risk,Training,Yes
+998,Portuguese,Female,18,5-10 hours,3,0,0,11,12,13,C (12-13),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+999,Portuguese,Female,18,2-5 hours,2,0,0,5,0,0,F (0-9),Higher education,5th-9th grade,Yes,Yes,FAIL,FAIL,0.085,High risk,Training,Yes
+1000,Portuguese,Female,18,2-5 hours,2,1,2,9,10,10,D (10-11),Primary (4th grade),Primary (4th grade),No,No,PASS,PASS,0.805,Low risk,Test (unseen),Yes
+1001,Portuguese,Female,19,Under 2 hours,1,1,0,5,0,0,F (0-9),Primary (4th grade),Primary (4th grade),No,No,FAIL,FAIL,0.035,High risk,Training,Yes
+1002,Portuguese,Female,17,Over 10 hours,4,0,0,18,18,18,A (16-20),Higher education,5th-9th grade,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+1003,Portuguese,Female,17,2-5 hours,2,0,5,11,11,12,C (12-13),5th-9th grade,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+1004,Portuguese,Female,18,2-5 hours,2,0,2,8,10,11,D (10-11),Primary (4th grade),Primary (4th grade),No,Yes,PASS,PASS,0.91,Low risk,Training,Yes
+1005,Portuguese,Female,18,2-5 hours,2,0,0,11,11,12,C (12-13),Primary (4th grade),5th-9th grade,No,No,PASS,PASS,0.8,Low risk,Test (unseen),Yes
+1006,Portuguese,Female,19,2-5 hours,2,3,0,8,0,0,F (0-9),Primary (4th grade),Primary (4th grade),No,No,FAIL,FAIL,0.04,High risk,Training,Yes
+1007,Portuguese,Female,18,5-10 hours,3,0,5,14,14,15,B (14-15),5th-9th grade,5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+1008,Portuguese,Male,17,2-5 hours,2,1,4,10,11,11,D (10-11),Higher education,Secondary,Yes,Yes,PASS,PASS,0.925,Low risk,Training,Yes
+1009,Portuguese,Female,18,2-5 hours,2,0,0,10,10,10,D (10-11),Secondary,Secondary,No,Yes,PASS,PASS,0.91,Low risk,Test (unseen),Yes
+1010,Portuguese,Female,17,2-5 hours,2,0,2,12,12,12,C (12-13),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+1011,Portuguese,Female,17,2-5 hours,2,0,0,15,14,15,B (14-15),Secondary,5th-9th grade,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+1012,Portuguese,Male,18,Under 2 hours,1,0,2,14,13,14,B (14-15),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+1013,Portuguese,Female,18,5-10 hours,3,0,0,19,17,18,A (16-20),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+1014,Portuguese,Female,18,2-5 hours,2,0,0,16,15,15,B (14-15),Primary (4th grade),5th-9th grade,No,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+1015,Portuguese,Female,18,2-5 hours,2,0,6,13,12,13,C (12-13),Secondary,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+1016,Portuguese,Female,17,2-5 hours,2,0,4,15,14,15,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+1017,Portuguese,Female,17,2-5 hours,2,0,0,13,13,13,C (12-13),Primary (4th grade),5th-9th grade,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+1018,Portuguese,Male,18,2-5 hours,2,0,0,8,10,9,F (0-9),Primary (4th grade),Secondary,No,Yes,FAIL,FAIL,0.295,High risk,Training,Yes
+1019,Portuguese,Male,18,5-10 hours,3,0,0,15,16,16,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+1020,Portuguese,Female,17,Under 2 hours,1,1,0,8,8,9,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.08,High risk,Training,Yes
+1021,Portuguese,Female,18,Under 2 hours,1,0,0,10,10,10,D (10-11),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes
+1022,Portuguese,Female,18,2-5 hours,2,0,0,7,5,0,F (0-9),Higher education,Higher education,Yes,Yes,FAIL,FAIL,0.24,High risk,Test (unseen),Yes
+1023,Portuguese,Male,18,Under 2 hours,1,0,3,9,10,10,D (10-11),Primary (4th grade),5th-9th grade,Yes,No,PASS,PASS,0.9,Low risk,Training,Yes
+1024,Portuguese,Female,17,5-10 hours,3,0,8,10,11,12,C (12-13),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+1025,Portuguese,Female,17,Under 2 hours,1,0,4,7,8,9,F (0-9),Primary (4th grade),5th-9th grade,Yes,Yes,FAIL,FAIL,0.1,High risk,Training,Yes
+1026,Portuguese,Female,18,5-10 hours,3,0,0,15,17,17,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+1027,Portuguese,Female,18,5-10 hours,3,0,4,10,11,12,C (12-13),Primary (4th grade),Primary (4th grade),Yes,Yes,PASS,PASS,0.99,Low risk,Training,Yes
+1028,Portuguese,Female,19,2-5 hours,2,1,4,7,8,9,F (0-9),Primary (4th grade),Primary (4th grade),Yes,Yes,FAIL,FAIL,0.05,High risk,Training,Yes
+1029,Portuguese,Female,18,2-5 hours,2,0,1,13,14,14,B (14-15),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+1030,Portuguese,Female,18,2-5 hours,2,0,1,16,16,16,A (16-20),Secondary,Secondary,Yes,Yes,PASS,PASS,0.995,Low risk,Test (unseen),Yes
+1031,Portuguese,Female,17,2-5 hours,2,0,10,8,9,9,F (0-9),Secondary,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.135,High risk,Training,Yes
+1032,Portuguese,Male,18,2-5 hours,2,0,4,17,18,19,A (16-20),Higher education,Higher education,Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+1033,Portuguese,Male,18,Under 2 hours,1,0,0,7,7,0,F (0-9),5th-9th grade,Primary (4th grade),Yes,Yes,FAIL,FAIL,0.13,High risk,Test (unseen),Yes
+1034,Portuguese,Male,17,2-5 hours,2,0,4,14,15,16,A (16-20),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,1.0,Low risk,Test (unseen),Yes
+1035,Portuguese,Male,19,Under 2 hours,1,1,0,5,8,0,F (0-9),Primary (4th grade),Primary (4th grade),No,Yes,FAIL,FAIL,0.04,High risk,Training,Yes
+1036,Portuguese,Male,18,Under 2 hours,1,1,0,7,7,0,F (0-9),Higher education,5th-9th grade,No,Yes,FAIL,FAIL,0.035,High risk,Training,Yes
+1037,Portuguese,Female,18,5-10 hours,3,0,0,14,17,15,B (14-15),5th-9th grade,5th-9th grade,No,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+1038,Portuguese,Female,17,2-5 hours,2,0,0,6,9,11,D (10-11),Higher education,Secondary,Yes,Yes,PASS,FAIL,0.38,High risk,Test (unseen),No
+1039,Portuguese,Female,18,Under 2 hours,1,0,4,7,9,10,D (10-11),Higher education,Higher education,Yes,Yes,PASS,PASS,0.795,Medium risk,Training,Yes
+1040,Portuguese,Female,19,5-10 hours,3,1,4,10,11,10,D (10-11),5th-9th grade,Secondary,Yes,Yes,PASS,PASS,0.975,Low risk,Training,Yes
+1041,Portuguese,Female,18,2-5 hours,2,0,4,15,15,16,A (16-20),Secondary,Primary (4th grade),Yes,Yes,PASS,PASS,1.0,Low risk,Training,Yes
+1042,Portuguese,Female,18,2-5 hours,2,0,6,11,12,9,F (0-9),Primary (4th grade),Primary (4th grade),No,Yes,FAIL,PASS,0.99,Low risk,Test (unseen),No
+1043,Portuguese,Male,17,Under 2 hours,1,0,6,10,10,10,D (10-11),Secondary,Primary (4th grade),Yes,Yes,PASS,PASS,0.935,Low risk,Test (unseen),Yes
+1044,Portuguese,Male,18,Under 2 hours,1,0,4,10,11,11,D (10-11),Secondary,5th-9th grade,Yes,Yes,PASS,PASS,0.995,Low risk,Training,Yes

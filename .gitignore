@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.DS_Store
+# rebuilt automatically by train.py / the app
+mini-project/model.joblib
+# large helper archive, not needed in the repo
+mini-project/PowerBI_Package.zip

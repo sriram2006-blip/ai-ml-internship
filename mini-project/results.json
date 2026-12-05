@@ -1,0 +1,32 @@
+{
+  "rows": 1044,
+  "train_rows": 835,
+  "test_rows": 209,
+  "accuracy": 0.9043062200956937,
+  "confusion_matrix": [
+    [
+      38,
+      8
+    ],
+    [
+      12,
+      151
+    ]
+  ],
+  "labels": [
+    "FAIL",
+    "PASS"
+  ],
+  "top_features": {
+    "G2": 0.3817,
+    "G1": 0.2108,
+    "failures": 0.0638,
+    "absences": 0.0484,
+    "goout": 0.0289,
+    "age": 0.0286,
+    "freetime": 0.0276,
+    "Fedu": 0.0263
+  },
+  "pass_count": 814,
+  "fail_count": 230
+}
