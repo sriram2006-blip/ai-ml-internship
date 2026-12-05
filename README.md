@@ -25,9 +25,9 @@ ai-ml-internship/
 ## Progress
 | Day | Module | Deliverable | Status |
 |---|---|---|---|
-| 1 | Introduction to AI | Five everyday uses of AI | Done |
-| 2 | AI Tools & Prompt Writing | Prompt set for study/office tasks | Done |
-| 3 | Introduction to Machine Learning | AI vs non-AI sorting | Done |
+| 1 | Introduction to AI | Five everyday uses of AI | In progress |
+| 2 | AI Tools & Prompt Writing | Prompt set for study/office tasks | Pending |
+| 3 | Introduction to Machine Learning | AI vs non-AI sorting | Pending |
 | 4 | Data & Features | Student marks / house-price dataset | Pending |
 | 5 | Types of Machine Learning | Match problems to learning type | Pending |
 | 6 | Preparing Data | Clean a sample dataset | Pending |
@@ -40,4 +40,4 @@ ai-ml-internship/
 Beginner-friendly AI tools, Google Colab / Jupyter Notebook, sample datasets, spreadsheet software, Git & GitHub.
 
 ## Milestones
-- **Milestone 1** (Modules 01-03): Foundations and version control setup. This repository.
+- **Milestone 1** (Modules 01-03): Foundations and version control setup. This repository. Work in progress; the Day 1-3 files are currently starter drafts and will be rewritten as I complete each module.
