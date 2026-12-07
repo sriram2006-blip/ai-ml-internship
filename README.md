@@ -9,6 +9,13 @@
 This repository holds my work for the Plant Green Inertia Winter 2026 internship.
 Each day has its own folder with that day's project or application.
 
+## Problem Statement Submission
+**GradeGuard: Student early-warning system**
+
+Project plan (PDF): [View on Google Drive](https://drive.google.com/file/d/1Zj2An-YRxFTyyereHD_NoiCI5Kqzn74m/view?usp=sharing)
+
+Prototype code: [mini-project](mini-project/)
+
 ## Repository structure
 ```
 ai-ml-internship/
