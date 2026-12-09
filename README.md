@@ -26,7 +26,11 @@ ai-ml-internship/
 │   └── prompt-set.md
 ├── day03-intro-to-ml/
 │   └── ai-vs-non-ai.md
-└── (Days 4-10 will be added as I progress)
+├── day04-data-and-features/
+│   └── student-marks.xlsx
+├── day07-first-ml-model/
+│   └── sentiment_analysis_emoji.ipynb
+└── (Other days will be added as I progress)
 ```
 
 ## Progress
@@ -35,10 +39,10 @@ ai-ml-internship/
 | 1 | Introduction to AI | Five everyday uses of AI | In progress |
 | 2 | AI Tools & Prompt Writing | Prompt set for study/office tasks | Pending |
 | 3 | Introduction to Machine Learning | AI vs non-AI sorting | Pending |
-| 4 | Data & Features | Student marks / house-price dataset | Pending |
+| 4 | Data & Features | Student marks sheet (Excel formulas) | Done |
 | 5 | Types of Machine Learning | Match problems to learning type | Pending |
 | 6 | Preparing Data | Clean a sample dataset | Pending |
-| 7 | First ML Model | Train a basic model | Pending |
+| 7 | First ML Model | Sentiment analysis with emoji (Colab notebook) | Done |
 | 8 | Checking Model Results | Record and discuss predictions | Pending |
 | 9 | AI Mini Project | Prediction/classification demo | Pending |
 | 10 | Review & Responsible AI | Final presentation | Pending |
