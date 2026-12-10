@@ -30,6 +30,8 @@ ai-ml-internship/
 │   └── student-marks.xlsx
 ├── day07-first-ml-model/
 │   └── sentiment_analysis_emoji.ipynb
+├── object-detection-opencv/
+│   └── detect.py
 └── (Other days will be added as I progress)
 ```
 

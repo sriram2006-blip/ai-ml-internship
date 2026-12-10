@@ -1,0 +1,26 @@
+Feeding 20 images to YOLOv4-tiny (confidence limit 0.4, overlap limit 0.4)
+
+  000000000139.jpg   4 objects    96 ms  2 chair, 1 tvmonitor, 1 vase
+  000000000285.jpg   1 objects    18 ms  1 bear
+  000000000632.jpg   1 objects    18 ms  1 pottedplant
+  000000000724.jpg   1 objects    19 ms  1 stop sign
+  000000000776.jpg   0 objects    18 ms  nothing found
+  000000000785.jpg   2 objects    17 ms  1 person, 1 skis
+  000000000802.jpg   1 objects    16 ms  1 oven
+  000000000872.jpg   1 objects    16 ms  1 person
+  000000000885.jpg   3 objects    17 ms  2 person, 1 tennis racket
+  000000001000.jpg   6 objects    16 ms  6 person
+  000000001268.jpg   4 objects    17 ms  4 person
+  000000001296.jpg   2 objects    17 ms  1 cell phone, 1 person
+  000000001353.jpg   0 objects    17 ms  nothing found
+  000000001425.jpg   1 objects    17 ms  1 cup
+  000000001490.jpg   2 objects    18 ms  1 person, 1 surfboard
+  000000001503.jpg   3 objects    19 ms  1 keyboard, 1 laptop, 1 tvmonitor
+  000000001532.jpg   5 objects    17 ms  3 car, 2 truck
+  000000001584.jpg   5 objects    19 ms  3 bus, 2 person
+  000000001675.jpg   0 objects    16 ms  nothing found
+  000000001761.jpg   2 objects    19 ms  2 aeroplane
+
+44 objects in 20 images, average confidence 0.74, 0.6 s in total
+Most common: person (18), car (3), bus (3), tvmonitor (2), chair (2), truck (2), aeroplane (2), vase (1)
+Saved: output/annotated/ (pictures), output/detections.csv, output/summary.json

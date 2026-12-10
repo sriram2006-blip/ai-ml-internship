@@ -1,0 +1,28 @@
+{
+  "images": 20,
+  "skipped": [],
+  "objects": 44,
+  "average_confidence": 0.74,
+  "seconds": 0.6,
+  "by_label": {
+    "person": 18,
+    "car": 3,
+    "bus": 3,
+    "tvmonitor": 2,
+    "chair": 2,
+    "truck": 2,
+    "aeroplane": 2,
+    "vase": 1,
+    "bear": 1,
+    "pottedplant": 1,
+    "stop sign": 1,
+    "skis": 1,
+    "oven": 1,
+    "tennis racket": 1,
+    "cell phone": 1,
+    "cup": 1,
+    "surfboard": 1,
+    "keyboard": 1,
+    "laptop": 1
+  }
+}

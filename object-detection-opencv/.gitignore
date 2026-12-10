@@ -1,0 +1,5 @@
+model/
+images/
+output/
+__pycache__/
+.pytest_cache/

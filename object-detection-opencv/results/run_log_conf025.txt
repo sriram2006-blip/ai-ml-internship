@@ -1,0 +1,26 @@
+Feeding 20 images to YOLOv4-tiny (confidence limit 0.25, overlap limit 0.4)
+
+  000000000139.jpg   5 objects    55 ms  2 tvmonitor, 2 chair, 1 vase
+  000000000285.jpg   1 objects    19 ms  1 bear
+  000000000632.jpg   2 objects    20 ms  1 pottedplant, 1 chair
+  000000000724.jpg   1 objects    17 ms  1 stop sign
+  000000000776.jpg   1 objects    16 ms  1 teddy bear
+  000000000785.jpg   2 objects    16 ms  1 person, 1 skis
+  000000000802.jpg   2 objects    16 ms  1 oven, 1 refrigerator
+  000000000872.jpg   1 objects    16 ms  1 person
+  000000000885.jpg   6 objects    17 ms  4 person, 1 tennis racket, 1 sports ball
+  000000001000.jpg   7 objects    16 ms  7 person
+  000000001268.jpg   4 objects    16 ms  4 person
+  000000001296.jpg   2 objects    17 ms  1 cell phone, 1 person
+  000000001353.jpg   0 objects    16 ms  nothing found
+  000000001425.jpg   2 objects    16 ms  1 cup, 1 cake
+  000000001490.jpg   2 objects    17 ms  1 person, 1 surfboard
+  000000001503.jpg   3 objects    17 ms  1 keyboard, 1 laptop, 1 tvmonitor
+  000000001532.jpg   6 objects    16 ms  3 car, 3 truck
+  000000001584.jpg   5 objects    15 ms  3 bus, 2 person
+  000000001675.jpg   2 objects    16 ms  2 cat
+  000000001761.jpg   2 objects    18 ms  2 aeroplane
+
+56 objects in 20 images, average confidence 0.651, 0.5 s in total
+Most common: person (21), tvmonitor (3), chair (3), car (3), truck (3), bus (3), cat (2), aeroplane (2)
+Saved: /private/tmp/claude-501/s/751196496645/scratchpad/out25b/annotated/ (pictures), /private/tmp/claude-501/s/751196496645/scratchpad/out25b/detections.csv, /private/tmp/claude-501/s/751196496645/scratchpad/out25b/summary.json
