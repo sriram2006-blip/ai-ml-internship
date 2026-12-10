@@ -120,3 +120,34 @@ def montage(maps, count=16, tile=104):
         tiles.append(np.zeros_like(tiles[0]))
     rows = [np.hstack(tiles[i:i + cols]) for i in range(0, len(tiles), cols)]
     return cv2.applyColorMap(np.vstack(rows), cv2.COLORMAP_VIRIDIS)
+
+
+class Presence:
+    """Turns noisy frame-by-frame detections into steady "appeared" / "left" events.
+
+    A label must be seen in `appear_after` frames in a row to count as present,
+    and missing for `vanish_after` frames in a row to count as gone. This stops
+    the screen flickering when the model is unsure for a single frame.
+    """
+
+    def __init__(self, appear_after=2, vanish_after=8):
+        self.appear_after, self.vanish_after = appear_after, vanish_after
+        self.seen, self.missed, self.present = {}, {}, set()
+
+    def update(self, labels):
+        """Give the labels found in this frame; return (appeared, left)."""
+        appeared, left = set(), set()
+        for label in set(labels) | set(self.seen) | self.present:
+            if label in labels:
+                self.seen[label] = self.seen.get(label, 0) + 1
+                self.missed[label] = 0
+                if label not in self.present and self.seen[label] >= self.appear_after:
+                    self.present.add(label)
+                    appeared.add(label)
+            else:
+                self.seen[label] = 0
+                self.missed[label] = self.missed.get(label, 0) + 1
+                if label in self.present and self.missed[label] >= self.vanish_after:
+                    self.present.discard(label)
+                    left.add(label)
+        return appeared, left

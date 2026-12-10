@@ -10,7 +10,7 @@ import numpy as np
 import pytest
 
 import fetch
-from detector import Detection, Detector, draw, iou, montage
+from detector import Detection, Detector, Presence, draw, iou, montage
 
 HERE = fetch.HERE
 HAVE_MODEL = all((fetch.MODEL_DIR / n).exists() for n in fetch.MODEL_FILES)
@@ -80,3 +80,32 @@ def test_unreadable_image_is_skipped_not_a_crash(tmp_path):
     (tmp_path / "broken.jpg").write_text("this is not an image")
     result = run_cli("run", "--images", str(tmp_path), "--out", str(tmp_path / "out"))
     assert result.returncode == 0 and "skipped broken.jpg" in result.stdout
+
+
+def test_presence_needs_two_frames_to_appear_and_eight_to_leave():
+    p = Presence(appear_after=2, vanish_after=8)
+    assert p.update({"scissors"}) == (set(), set())          # one frame is not enough
+    assert p.update({"scissors"}) == ({"scissors"}, set())   # second frame: it appeared
+    assert p.update({"scissors"}) == (set(), set())          # no repeat alert
+    for _ in range(7):
+        assert p.update(set()) == (set(), set())             # missing, but not yet "gone"
+    assert p.update(set()) == (set(), {"scissors"})
+
+
+def test_presence_ignores_a_single_frame_flicker():
+    p = Presence()
+    p.update({"cup"})
+    p.update(set())
+    assert p.update({"cup"}) == (set(), set())               # the streak was broken
+
+
+def test_camera_rejects_unknown_object_name():
+    result = run_cli("camera", "--watch", "scisors")
+    assert result.returncode != 0 or "Model files missing" in result.stderr
+
+
+def test_camera_reports_a_missing_video_file():
+    if not HAVE_MODEL:
+        pytest.skip("run `python detect.py fetch` first")
+    result = run_cli("camera", "--source", "no_such_video.mp4")
+    assert result.returncode != 0 and "Cannot open video file" in result.stderr

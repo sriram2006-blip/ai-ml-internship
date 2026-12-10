@@ -10,12 +10,13 @@ import csv
 import json
 import sys
 import time
+from datetime import datetime
 from collections import Counter
 from pathlib import Path
 
 import cv2
 
-from detector import Detector, draw, iou, montage
+from detector import Detector, Presence, draw, iou, montage
 from fetch import HERE, IMAGE_DIR, MODEL_DIR, fetch_all
 
 IMAGE_TYPES = {".jpg", ".jpeg", ".png", ".bmp"}
@@ -137,6 +138,73 @@ def cmd_explain(args):
     print(f"Saved picture: {out / (path.stem + '_detected.jpg')}")
 
 
+def open_source(text):
+    """'0' means the first camera. Anything else is a video file."""
+    source = int(text) if text.isdigit() else text
+    capture = cv2.VideoCapture(source)
+    if not capture.isOpened():
+        if isinstance(source, int):
+            sys.exit(f"Cannot open camera {source}. On a Mac, allow your terminal app under "
+                     f"System Settings > Privacy & Security > Camera, then run this again. "
+                     f"Try --source 1 if you have more than one camera.")
+        sys.exit(f"Cannot open video file: {source}")
+    return capture
+
+
+def cmd_camera(args):
+    detector = load_detector()
+    unknown = [w for w in args.watch if w not in detector.labels]
+    if unknown:
+        sys.exit(f"Unknown object name: {', '.join(unknown)}. Names are in model/coco.names "
+                 f"(for example: scissors, cell phone, bottle).")
+    watch = set(args.watch)
+    capture = open_source(args.source)
+    out = Path(args.out)
+    out.mkdir(parents=True, exist_ok=True)
+    presence = Presence()
+    print(f"Camera on. Looking for {', '.join(sorted(watch)) or 'everything'} "
+          f"(confidence >= {args.conf}). Press Ctrl+C{' or q' if args.show else ''} to stop.\n")
+
+    frames, started, first_seen = 0, time.time(), {}
+    try:
+        while args.max_frames is None or frames < args.max_frames:
+            ok, frame = capture.read()
+            if not ok:
+                print("No more frames (end of video or the camera stopped).")
+                break
+            frames += 1
+            found, _ = detector.detect(frame, args.conf, args.nms)
+            if watch:
+                found = [d for d in found if d.label in watch]
+            best = {}
+            for d in found:
+                best[d.label] = max(best.get(d.label, 0), d.confidence)
+
+            appeared, left = presence.update(set(best))
+            now = datetime.now().strftime("%H:%M:%S")
+            for label in sorted(appeared):
+                picture = out / f"{datetime.now():%Y%m%d_%H%M%S}_{label.replace(' ', '_')}.jpg"
+                cv2.imwrite(str(picture), draw(frame, found))
+                first_seen.setdefault(label, now)
+                print(f"[{now}] FOUND  {label.upper()}  ({best[label]:.0%} sure)  snapshot: {picture.name}")
+            for label in sorted(left):
+                print(f"[{now}] gone   {label}")
+
+            if args.show:
+                cv2.imshow("Object detection (press q to quit)", draw(frame, found))
+                if cv2.waitKey(1) & 0xFF == ord("q"):
+                    break
+    except KeyboardInterrupt:
+        print()
+    finally:
+        capture.release()
+        if args.show:
+            cv2.destroyAllWindows()
+    seconds = max(time.time() - started, 1e-9)
+    print(f"\nStopped after {frames} frames ({frames / seconds:.0f} frames per second).")
+    print("Objects found:", ", ".join(f"{k} (first at {v})" for k, v in first_seen.items()) or "none")
+
+
 def main():
     parser = argparse.ArgumentParser(description="Terminal object detector (OpenCV + YOLOv4-tiny)")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -158,6 +226,18 @@ def main():
     explain.add_argument("--out", default=str(HERE / "output" / "explain"))
     common(explain)
     explain.set_defaults(func=cmd_explain)
+
+
+    cam = sub.add_parser("camera", help="detect objects live from the camera (or a video file)")
+    cam.add_argument("--source", default="0", help="camera number (default 0) or a video file")
+    cam.add_argument("--watch", nargs="*", default=[], metavar="OBJECT",
+                     help="only report these objects, e.g. --watch scissors")
+    cam.add_argument("--show", action="store_true", help="also open a window with boxes (press q to quit)")
+    cam.add_argument("--max-frames", type=int, default=None, help="stop after this many frames")
+    cam.add_argument("--out", default=str(HERE / "output" / "camera"), help="where snapshots are saved")
+    cam.add_argument("--conf", type=float, default=0.3, help="minimum confidence (default 0.3)")
+    cam.add_argument("--nms", type=float, default=0.4, help="overlap limit for NMS (default 0.4)")
+    cam.set_defaults(func=cmd_camera)
 
     args = parser.parse_args()
     for name in ("conf", "nms"):
