@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn==1.9.1  # must match the version that saved the GradeGuard model
+joblib
+streamlit
+opencv-python>=4.8,<5
+fastembed
+pypdf
+requests
+pytest

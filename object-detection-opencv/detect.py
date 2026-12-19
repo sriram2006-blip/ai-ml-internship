@@ -148,7 +148,57 @@ def open_source(text):
                      f"System Settings > Privacy & Security > Camera, then run this again. "
                      f"Try --source 1 if you have more than one camera.")
         sys.exit(f"Cannot open video file: {source}")
+    if isinstance(source, int):
+        # Cameras need a moment to start. Early frames are often missing or black.
+        frame = None
+        for _ in range(30):
+            ok, got = capture.read()
+            if ok:
+                frame = got
+                time.sleep(0.03)
+        if frame is None:
+            capture.release()
+            sys.exit(f"Camera {source} opened but sent no pictures. Run  python detect.py cameras  "
+                     f"to check each camera, and make sure your terminal app is allowed to use the camera.")
+        if frame.mean() < 3:
+            print(f"Warning: camera {source} is sending black pictures. Is the lens covered, "
+                  f"or is camera permission missing? Try  python detect.py cameras\n")
     return capture
+
+
+def cmd_cameras(args):
+    """Check cameras 0 to 3 and save one test picture from each."""
+    out = Path(args.out)
+    out.mkdir(parents=True, exist_ok=True)
+    found = False
+    for index in range(4):
+        capture = cv2.VideoCapture(index)
+        if not capture.isOpened():
+            print(f"camera {index}: not available")
+            continue
+        frame = None
+        for _ in range(30):                      # warm-up
+            ok, got = capture.read()
+            if ok:
+                frame = got
+                time.sleep(0.03)
+        capture.release()
+        if frame is None:
+            print(f"camera {index}: opens but sends no pictures (permission problem or camera in use)")
+            continue
+        found = True
+        picture = out / f"camera_test_{index}.jpg"
+        cv2.imwrite(str(picture), frame)
+        height, width = frame.shape[:2]
+        brightness = frame.mean()
+        verdict = "BLACK picture (covered lens or no permission)" if brightness < 3 else "looks fine"
+        print(f"camera {index}: {width}x{height}, brightness {brightness:.0f}/255, {verdict}. Saved {picture}")
+    if not found:
+        print("\nNo working camera. On a Mac: System Settings > Privacy & Security > Camera, "
+              "turn on your terminal app, quit it completely and open it again.")
+    else:
+        print("\nOpen the saved pictures to see which camera is your webcam, then use "
+              "python detect.py camera --source NUMBER --show")
 
 
 def cmd_camera(args):
@@ -227,6 +277,10 @@ def main():
     common(explain)
     explain.set_defaults(func=cmd_explain)
 
+
+    check = sub.add_parser("cameras", help="check which cameras work and save a test picture from each")
+    check.add_argument("--out", default=str(HERE / "output" / "camera"), help="where test pictures are saved")
+    check.set_defaults(func=cmd_cameras)
 
     cam = sub.add_parser("camera", help="detect objects live from the camera (or a video file)")
     cam.add_argument("--source", default="0", help="camera number (default 0) or a video file")

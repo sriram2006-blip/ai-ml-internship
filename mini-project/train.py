@@ -1,104 +1,137 @@
 """
-train.py - Train a model that predicts whether a student will PASS or FAIL.
+train.py - Train the models that predict whether a student will PASS or FAIL.
 
 Steps (each one is marked in the code below):
   1. Load the two CSV files and join them into one big table
-  2. Create the label: PASS if final grade G3 >= 10, else FAIL
-  3. Choose the input columns (features)
-  4. Split the data: 80% to learn from, 20% to test on
-  5. Train a Random Forest model
-  6. Check accuracy on the 20% the model has never seen
-  7. Save the model and the results so the dashboard can use them
+  2. Split by STUDENT: about 80% to learn from, 20% to test on
+  3. Train two Random Forest models (after term 1, and after term 2)
+  4. Check each one on students it has never seen
+  5. Save the models and results so the dashboard can use them
+  6. Export files for Power BI and a sample class sheet
 """
 import json
+
 import joblib
 import pandas as pd
 from sklearn.compose import ColumnTransformer
 from sklearn.ensemble import RandomForestClassifier
-from sklearn.metrics import accuracy_score, confusion_matrix, classification_report
-from sklearn.model_selection import train_test_split
+from sklearn.metrics import accuracy_score, confusion_matrix
+from sklearn.model_selection import StratifiedGroupKFold
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder
 
-PASS_MARK = 10  # grades are out of 20; 10 or more = pass
+import gradeguard as gg
 
-# ---- 1. Load data ---------------------------------------------------------
-math = pd.read_csv("data/student-mat.csv", sep=";")
-math["subject"] = "Math"
-port = pd.read_csv("data/student-por.csv", sep=";")
-port["subject"] = "Portuguese"
-df = pd.concat([math, port], ignore_index=True)
-print(f"Total students (rows): {len(df)}")
+LABELS = ["FAIL", "PASS"]
 
-# ---- 2. Create the label -------------------------------------------------
-df["result"] = (df["G3"] >= PASS_MARK).map({True: "PASS", False: "FAIL"})
-print(df["result"].value_counts())
 
-# ---- 3. Choose features --------------------------------------------------
-# G1 and G2 are the marks from the first two terms. G3 is the final mark,
-# so we must NOT use G3 as an input (that would be cheating: it IS the answer).
-number_cols = ["age", "Medu", "Fedu", "studytime", "failures", "freetime",
-               "goout", "health", "absences", "G1", "G2"]
-text_cols = ["subject", "schoolsup", "famsup", "higher", "internet"]
-X = df[number_cols + text_cols]
-y = df["result"]
+def build_model(stage):
+    # Text columns (like "yes"/"no") are turned into numbers first.
+    prep = ColumnTransformer(
+        [("text", OneHotEncoder(handle_unknown="ignore"), list(gg.TEXT_CHOICES))],
+        remainder="passthrough",
+    )
+    return Pipeline([
+        ("prep", prep),
+        ("forest", RandomForestClassifier(n_estimators=200, random_state=42)),
+    ])
 
-# ---- 4. Split ------------------------------------------------------------
-X_train, X_test, y_train, y_test = train_test_split(
-    X, y, test_size=0.2, random_state=42, stratify=y
-)
 
-# ---- 5. Train ------------------------------------------------------------
-# Text columns (like "yes"/"no") are turned into numbers first.
-prep = ColumnTransformer(
-    [("text", OneHotEncoder(handle_unknown="ignore"), text_cols)],
-    remainder="passthrough",
-)
-model = Pipeline([
-    ("prep", prep),
-    ("forest", RandomForestClassifier(n_estimators=200, random_state=42)),
-])
-model.fit(X_train, y_train)
-
-# ---- 6. Check results ----------------------------------------------------
-pred = model.predict(X_test)
-acc = accuracy_score(y_test, pred)
-labels = ["FAIL", "PASS"]
-cm = confusion_matrix(y_test, pred, labels=labels)
-print(f"\nAccuracy on unseen students: {acc:.1%}")
-print(classification_report(y_test, pred))
-
-# Which columns mattered most?
-names = model.named_steps["prep"].get_feature_names_out()
-importance = pd.Series(model.named_steps["forest"].feature_importances_, index=names)
-importance.index = [n.split("__")[-1] for n in importance.index]
-top = importance.sort_values(ascending=False).head(8)
-print("Most important columns:\n", top)
-
-# ---- 7. Save -------------------------------------------------------------
-joblib.dump(model, "model.joblib")
-with open("results.json", "w") as f:
-    json.dump({
-        "rows": int(len(df)),
-        "train_rows": int(len(X_train)),
-        "test_rows": int(len(X_test)),
-        "accuracy": float(acc),
+def score(y_true, y_pred):
+    cm = confusion_matrix(y_true, y_pred, labels=LABELS)
+    return {
+        "accuracy": float(accuracy_score(y_true, y_pred)),
         "confusion_matrix": cm.tolist(),
-        "labels": labels,
-        "top_features": top.round(4).to_dict(),
-        "pass_count": int((df["result"] == "PASS").sum()),
-        "fail_count": int((df["result"] == "FAIL").sum()),
-    }, f, indent=2)
-print("\nSaved model.joblib and results.json")
+        "fail_caught": int(cm[0][0]),
+        "fail_total": int(cm[0].sum()),
+        "flagged": int(cm[:, 0].sum()),
+    }
 
-# ---- 8. Export a file for Power BI ---------------------------------------
-# One row per student with the model's prediction next to the real result.
-out = df.copy()
-out["Predicted"] = model.predict(X)
-out["PassProbability"] = model.predict_proba(X)[:, list(model.classes_).index("PASS")].round(3)
-out["Split"] = "Train"
-out.loc[X_test.index, "Split"] = "Test"          # Test = students the model never saw
-out["Correct"] = (out["result"] == out["Predicted"]).map({True: "Yes", False: "No"})
-out = out.rename(columns={"result": "ActualResult"})
-out.to_csv("powerbi_data.csv", index=False)
-print("Saved powerbi_data.csv for Power BI")
+
+def main():
+    # ---- 1. Load ----------------------------------------------------------
+    df = gg.load_data()
+    y = df["result"]
+    groups = gg.student_groups(df)
+
+    # ---- 2. Split by student ---------------------------------------------
+    # Five parts; every student's rows stay together in one part.
+    folds = list(StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42)
+                 .split(df, y, groups))
+    train_idx, test_idx = folds[0]
+
+    results = {
+        "rows": int(len(df)),
+        "students": int(groups.nunique()),
+        "train_rows": int(len(train_idx)),
+        "test_rows": int(len(test_idx)),
+        "pass_count": int((y == "PASS").sum()),
+        "fail_count": int((y == "FAIL").sum()),
+        # What you would score by saying PASS for everyone
+        "baseline_accuracy": float((y.iloc[test_idx] == "PASS").mean()),
+        "stages": {},
+    }
+    saved = {}
+
+    for stage in gg.STAGES:
+        X = df[gg.features(stage)]
+
+        # ---- 3 & 4. Train, then check ------------------------------------
+        model = build_model(stage).fit(X.iloc[train_idx], y.iloc[train_idx])
+        info = score(y.iloc[test_idx], model.predict(X.iloc[test_idx]))
+
+        # One split can be lucky, so also test on all five parts in turn
+        per_fold = [score(y.iloc[te],
+                          build_model(stage).fit(X.iloc[tr], y.iloc[tr]).predict(X.iloc[te]))
+                    for tr, te in folds]
+        info["cv_accuracy"] = sum(f["accuracy"] for f in per_fold) / len(per_fold)
+        info["cv_fail_recall"] = (sum(f["fail_caught"] for f in per_fold)
+                                  / sum(f["fail_total"] for f in per_fold))
+
+        # Are the mistakes different between the two subjects?
+        pred = pd.Series(model.predict(X.iloc[test_idx]), index=X.index[test_idx])
+        info["by_subject"] = {
+            subject: score(y.loc[rows.index], rows)
+            for subject, rows in pred.groupby(df.loc[pred.index, "subject"])
+        }
+
+        names = [n.split("__")[-1] for n in model.named_steps["prep"].get_feature_names_out()]
+        importance = pd.Series(model.named_steps["forest"].feature_importances_, index=names)
+        info["top_features"] = importance.sort_values(ascending=False).head(8).round(4).to_dict()
+        results["stages"][stage] = info
+
+        # Typical passing student, used to explain a warning
+        passed = df.iloc[train_idx][y.iloc[train_idx] == "PASS"]
+        typical = {c: int(round(passed[c].median())) if c in gg.NUMBER_RANGES
+                   else passed[c].mode()[0] for c in gg.features(stage)}
+        saved[stage] = {"model": model, "typical": typical}
+
+        print(f"{gg.STAGES[stage]}: accuracy {info['accuracy']:.1%}, "
+              f"caught {info['fail_caught']} of {info['fail_total']} failing | "
+              f"5-fold average {info['cv_accuracy']:.1%}")
+
+    # ---- 5. Save ----------------------------------------------------------
+    joblib.dump(saved, "model.joblib")
+    with open("results.json", "w") as f:
+        json.dump(results, f, indent=2)
+
+    # ---- 6. Exports -------------------------------------------------------
+    # Power BI: one row per record with the after-term-2 prediction
+    model = saved["term2"]["model"]
+    out = df.rename(columns={"result": "ActualResult"})
+    out["Predicted"] = model.predict(df[gg.features("term2")])
+    out["PassProbability"] = gg.pass_chance(model, df, "term2").round(3)
+    out["Split"] = "Train"
+    out.loc[df.index[test_idx], "Split"] = "Test"
+    out["Correct"] = (out["ActualResult"] == out["Predicted"]).map({True: "Yes", False: "No"})
+    out.to_csv("powerbi_data.csv", index=False)
+
+    # A small class sheet to try the upload tab (students the model never saw)
+    sample = df.iloc[test_idx].sample(25, random_state=1)[gg.features("term2")]
+    sample.insert(0, "student", [f"S{i:03d}" for i in range(1, len(sample) + 1)])
+    sample.to_csv("sample_class.csv", index=False)
+    print("Saved model.joblib, results.json, powerbi_data.csv, sample_class.csv")
+
+
+if __name__ == "__main__":
+    main()

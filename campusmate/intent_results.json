@@ -1,0 +1,19 @@
+{
+  "train_sentences": 96,
+  "test_sentences": 24,
+  "test_accuracy": 0.9166666666666666,
+  "first_loss": 1.6727939329056618,
+  "last_loss": 0.0002605010743668885,
+  "mistakes": [
+    {
+      "text": "do you think i will get through this term",
+      "expected": "predict",
+      "got": "chat"
+    },
+    {
+      "text": "hey how is it going",
+      "expected": "chat",
+      "got": "predict"
+    }
+  ]
+}

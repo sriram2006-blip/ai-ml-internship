@@ -1,0 +1,82 @@
+"""Training and test sentences for the intent model, written by hand.
+
+TRAIN teaches the network. TEST uses different wording and is never trained on.
+"""
+TRAIN = {
+    "predict": [
+        "will this student pass", "predict pass or fail", "is this student at risk",
+        "my term 1 mark is 8 will i pass", "G1 12 G2 14 what is my chance",
+        "check the risk for a student with 10 absences", "am i going to fail",
+        "what are the chances of passing with 2 past failures", "estimate the result for this student",
+        "student scored 7 and 9 is help needed", "can i clear the exam with these marks",
+        "risk level for marks 15 and 16", "he has 20 absences will he fail", "forecast my final grade",
+        "i got 6 in the first term am i safe", "how likely is she to pass",
+    ],
+    "documents": [
+        "what does the syllabus say about attendance", "find the exam rules in the document",
+        "according to the uploaded file what is the deadline", "search my notes for normalisation",
+        "what is the minimum attendance required", "summarise the policy document",
+        "when is the assignment due according to the pdf", "look up the grading scheme",
+        "what do my notes say about deadlock", "answer from the uploaded document",
+        "what are the hostel rules", "which chapter covers sorting in the syllabus",
+        "quote the leave policy", "is there a late fee mentioned in the handbook",
+        "what does the handbook say about backlogs", "check the pdf for the project guidelines",
+    ],
+    "vision": [
+        "what is in this image", "detect objects in the photo", "how many people are in the picture",
+        "is there a laptop in this image", "identify the things in my photo", "analyse this picture",
+        "count the chairs in the image", "can you see a phone here", "what objects do you see",
+        "look at the uploaded picture", "find the bottles in the photo", "describe what is shown in the image",
+        "is anyone visible in this snapshot", "scan the photo for books", "which items are on the desk in the picture",
+        "recognise the objects",
+    ],
+    "study_plan": [
+        "make me a study plan", "how should i prepare for my exams", "create a timetable for revision",
+        "give me a weekly schedule to improve", "plan my study hours", "help me organise my revision",
+        "i have 5 days before the test what should i do", "suggest a routine to raise my marks",
+        "build a 7 day preparation plan", "how do i divide time between subjects",
+        "draw up a schedule for maths practice", "what is the best way to revise in two weeks",
+        "i need a plan to clear my backlog", "set up a daily study timetable",
+        "how can i improve before the finals", "guide my preparation for next month",
+    ],
+    "calculate": [
+        "what is 45 * 12", "calculate 18 percent of 250", "add 34 and 89", "solve 144 / 12",
+        "compute (8 + 7) * 3", "what is 2 to the power 10", "how much is 75 minus 29",
+        "evaluate 3.5 * 4 + 2", "what is 90 divided by 6", "multiply 13 by 17",
+        "what percentage is 42 out of 60", "sum of 12 24 and 36", "1024 / 16",
+        "find 15% of 800", "subtract 48 from 100", "average of 10 14 and 18",
+    ],
+    "chat": [
+        "hello", "hi there", "good morning", "who are you", "what can you do",
+        "thank you", "tell me a joke", "i am feeling stressed", "explain what machine learning is",
+        "what is recursion", "bye", "how are you today", "i am worried about my future",
+        "explain photosynthesis simply", "why is the sky blue", "nice to meet you",
+    ],
+}
+
+TEST = [
+    ("do you think i will get through this term", "predict"),
+    ("term marks are 9 and 8 is this kid in danger", "predict"),
+    ("pass probability for someone who missed 15 classes", "predict"),
+    ("am i likely to fail with G1 5", "predict"),
+    ("what does the pdf mention about plagiarism", "documents"),
+    ("search the uploaded handbook for library timings", "documents"),
+    ("according to my notes what is paging", "documents"),
+    ("what is the attendance rule in the syllabus", "documents"),
+    ("tell me what objects are in this photo", "vision"),
+    ("are there any people in the image", "vision"),
+    ("count laptops in the picture", "vision"),
+    ("check this snapshot for a cell phone", "vision"),
+    ("prepare a revision timetable for me", "study_plan"),
+    ("how should i study for the finals next week", "study_plan"),
+    ("give me a plan to improve my maths marks", "study_plan"),
+    ("schedule my preparation for three subjects", "study_plan"),
+    ("calculate 56 * 8", "calculate"),
+    ("what is 20 percent of 90", "calculate"),
+    ("divide 500 by 4", "calculate"),
+    ("how much is 19 plus 23", "calculate"),
+    ("hey how is it going", "chat"),
+    ("explain what an operating system is", "chat"),
+    ("thanks a lot", "chat"),
+    ("i feel nervous", "chat"),
+]

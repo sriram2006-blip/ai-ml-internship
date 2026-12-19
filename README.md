@@ -14,7 +14,10 @@ Each day has its own folder with that day's project or application.
 
 Project plan (PDF): [View on Google Drive](https://drive.google.com/file/d/1Zj2An-YRxFTyyereHD_NoiCI5Kqzn74m/view?usp=sharing)
 
-Prototype code: [mini-project](mini-project/)
+Working project and results: [mini-project](mini-project/)
+
+## Major project
+**CampusMate: an AI study and student-support agent** (chat, document Q&A, live object detection, pass/fail prediction and multi-step tasks): [campusmate](campusmate/)
 
 ## Repository structure
 ```

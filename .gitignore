@@ -5,3 +5,5 @@ __pycache__/
 mini-project/model.joblib
 # large helper archive, not needed in the repo
 mini-project/PowerBI_Package.zip
+followups.db
+.pytest_cache/

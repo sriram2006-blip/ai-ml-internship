@@ -1,32 +1,135 @@
 {
   "rows": 1044,
+  "students": 662,
   "train_rows": 835,
   "test_rows": 209,
-  "accuracy": 0.9043062200956937,
-  "confusion_matrix": [
-    [
-      38,
-      8
-    ],
-    [
-      12,
-      151
-    ]
-  ],
-  "labels": [
-    "FAIL",
-    "PASS"
-  ],
-  "top_features": {
-    "G2": 0.3817,
-    "G1": 0.2108,
-    "failures": 0.0638,
-    "absences": 0.0484,
-    "goout": 0.0289,
-    "age": 0.0286,
-    "freetime": 0.0276,
-    "Fedu": 0.0263
-  },
   "pass_count": 814,
-  "fail_count": 230
+  "fail_count": 230,
+  "baseline_accuracy": 0.7799043062200957,
+  "stages": {
+    "term1": {
+      "accuracy": 0.8708133971291866,
+      "confusion_matrix": [
+        [
+          29,
+          17
+        ],
+        [
+          10,
+          153
+        ]
+      ],
+      "fail_caught": 29,
+      "fail_total": 46,
+      "flagged": 39,
+      "cv_accuracy": 0.8783446816341552,
+      "cv_fail_recall": 0.6739130434782609,
+      "by_subject": {
+        "Math": {
+          "accuracy": 0.810126582278481,
+          "confusion_matrix": [
+            [
+              16,
+              9
+            ],
+            [
+              6,
+              48
+            ]
+          ],
+          "fail_caught": 16,
+          "fail_total": 25,
+          "flagged": 22
+        },
+        "Portuguese": {
+          "accuracy": 0.9076923076923077,
+          "confusion_matrix": [
+            [
+              13,
+              8
+            ],
+            [
+              4,
+              105
+            ]
+          ],
+          "fail_caught": 13,
+          "fail_total": 21,
+          "flagged": 17
+        }
+      },
+      "top_features": {
+        "G1": 0.3983,
+        "absences": 0.0846,
+        "failures": 0.0674,
+        "age": 0.0535,
+        "goout": 0.05,
+        "health": 0.0432,
+        "freetime": 0.0425,
+        "Fedu": 0.0404
+      }
+    },
+    "term2": {
+      "accuracy": 0.9090909090909091,
+      "confusion_matrix": [
+        [
+          35,
+          11
+        ],
+        [
+          8,
+          155
+        ]
+      ],
+      "fail_caught": 35,
+      "fail_total": 46,
+      "flagged": 43,
+      "cv_accuracy": 0.9224098270150902,
+      "cv_fail_recall": 0.7956521739130434,
+      "by_subject": {
+        "Math": {
+          "accuracy": 0.8860759493670886,
+          "confusion_matrix": [
+            [
+              19,
+              6
+            ],
+            [
+              3,
+              51
+            ]
+          ],
+          "fail_caught": 19,
+          "fail_total": 25,
+          "flagged": 22
+        },
+        "Portuguese": {
+          "accuracy": 0.9230769230769231,
+          "confusion_matrix": [
+            [
+              16,
+              5
+            ],
+            [
+              5,
+              104
+            ]
+          ],
+          "fail_caught": 16,
+          "fail_total": 21,
+          "flagged": 21
+        }
+      },
+      "top_features": {
+        "G2": 0.3694,
+        "G1": 0.2278,
+        "failures": 0.0532,
+        "absences": 0.0498,
+        "goout": 0.0335,
+        "age": 0.0314,
+        "Fedu": 0.0262,
+        "freetime": 0.0261
+      }
+    }
+  }
 }

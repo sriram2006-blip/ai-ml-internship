@@ -1,0 +1,5 @@
+Students need at least 75 percent attendance to sit the final exam.
+
+Late assignments lose 10 percent of the marks for each day.
+
+The college library closes at 8 pm on weekdays.
